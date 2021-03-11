@@ -16,7 +16,7 @@ https://www.nolio.io/api/update/metric/
 Parameters :
 
 * metric_id: integer, required. The id for the corresponding Nolio [metric](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Metrics-Object)
-* new_value: string, required.
+* new_value: integer, required.
 * date_start: string, required. date of the metric. YYYY-MM-DD format 
 
 Example:
