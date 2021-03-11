@@ -1,0 +1,46 @@
+Create manual training
+
+#### Endpoint:
+  - **/create/training/**
+  - HTTP Method: **POST**
+
+Example:
+```
+Production:
+https://www.nolio.io/api/create/training/
+```
+Parameters :
+
+* id_partner: integer, required. 
+* sport_id: integer, required. The id of the Nolio sport
+* name: string, required.
+* date_start: string, required. date of the metric. YYYY-MM-DD format 
+* duration: integer, optional. Duration of training in seconds.
+* feeling : integer, optional. feeling id
+* rpe : integer, optional. feeling id
+* distance : integer, optional. distance in km
+* elevation_gain : integer, optional. elevation gain in m
+
+Example:
+```json
+  {
+    "id_partner": 1,
+    "sport_id": 1,
+    "name": "my manual training",
+    "date_start": "2020-08-01 14:54:33",
+    "duration": 36000,
+    "feeling": 2,
+    "rpe": 5,
+    "distance": 50,
+    "elevation_gain": 150
+  }
+```
+
+### Response
+A JSON containing the metrics data that was created or updated
+
+### Specific status code
+
+* 400 Bad request
+
+  * Training already exists
