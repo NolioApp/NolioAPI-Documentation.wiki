@@ -1,7 +1,7 @@
-* [Training map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Trainings-Object#training-map)
-* [Sport map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Trainings-Object#sport-map)
-* [Feeling map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Trainings-Object#feeling-map)
-* [RPE map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Trainings-Object#rpe-map)
+* [Training map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#training-map)
+* [Sport map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#sport-map)
+* [Feeling map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#feeling-map)
+* [RPE map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#rpe-map)
 
 # Training map
 
