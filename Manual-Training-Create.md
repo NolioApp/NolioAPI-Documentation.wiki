@@ -37,7 +37,7 @@ Example:
 ```
 
 ### Response
-A JSON containing the metrics data that was created or updated
+A JSON containing the training data that was created
 
 ### Specific status code
 
