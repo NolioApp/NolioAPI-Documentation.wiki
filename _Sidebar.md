@@ -2,4 +2,5 @@
 * [OAuth Documentation](https://github.com/NolioApp/NolioAPI-Documentation/wiki/OAuth-2)
 * [API Documentation](https://github.com/NolioApp/NolioAPI-Documentation/wiki/API-Routes)
 * [Nolio Media Kit](https://www.nolio.io/media_kit/)
+* [FAQ](https://github.com/NolioApp/NolioAPI-Documentation/wiki/FAQ)
 * [Contact us](https://github.com/NolioApp/NolioAPI-Documentation/wiki/ContactUs)
