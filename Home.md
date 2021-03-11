@@ -6,7 +6,7 @@ Nolio API was created to allow authenticated external third parties access or pu
 
 All requests to the API require a valid OAuth token, which identifies the application and the user account that the application is accessing data on behalf of.
 
-* OAuth Documentation
+* [OAuth Documentation](https://github.com/NolioApp/NolioAPI-Documentation/wiki/OAuth-2)
 * API Documentation
 * [Nolio Media Kit](https://www.nolio.io/media_kit/)
 
