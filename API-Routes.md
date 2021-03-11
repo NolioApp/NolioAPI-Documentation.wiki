@@ -1,5 +1,5 @@
 ## User
-* [**GET** /get/user](User-Get-Profile)
+* [**GET** /get/user/](User-Get-Profile)
 
 ## File
 * [**POST** /upload/file/](File-Upload)
