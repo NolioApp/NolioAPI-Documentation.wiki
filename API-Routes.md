@@ -12,5 +12,5 @@
 * [**POST** /update/training/](Training-Update)
 
 ## Objects
-* [**Metrics**](Metrics-Object)
-* [**Trainings**](Trainings-Object)
+* [**Metric**](Metric-Object)
+* [**Training**](Training-Object)
