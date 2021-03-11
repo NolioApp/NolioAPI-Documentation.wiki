@@ -12,12 +12,12 @@ https://www.nolio.io/api/update/training/
 Parameters :
 
 * id_partner: integer, required. 
-* sport_id: integer, optional. The id of the Nolio sport
+* sport_id: integer, required. The id of the [Nolio sport](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#sport-map)
 * name: string, optional.
 * date_start: string, optional. date of the metric. YYYY-MM-DD format 
 * duration: integer, optional. Duration of training in seconds.
-* feeling : integer, optional. feeling id
-* rpe : integer, optional. feeling id
+* feeling : integer, optional. [Nolio feeling](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#feeling-map)
+* rpe : integer, optional. [Nolio rpe](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#rpe-map)
 * distance : integer, optional. distance in km
 * elevation_gain : integer, optional. elevation gain in m
 
