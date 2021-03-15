@@ -2,7 +2,9 @@
 
 ## Intro
 
-Nolio API was created to allow authenticated external third parties access or push data in Nolio. To use the API you will need the application credentials available on Nolio API Portal (requests can be made at [www.nolio.io/api](www.nolio.io/api)).
+Nolio API was created to allow authenticated external third parties access or push data in Nolio. To use the API you will need the application credentials available on Nolio API Portal
+
+You can test and try our API on [www.sandbox.api.nolio.io](www.sandbox.api.nolio.io)
 
 All requests to the API require a valid OAuth token, which identifies the application and the user account that the application is accessing data on behalf of.
 
@@ -28,9 +30,11 @@ Accept: application/json
 
 API requests are made using JSON data passing a `Content-Type` of `application/json` and `Accept header` of `application/json`. By default all API requests will return JSON data.
 
-## Beta and production system
+## Production system
 
-When access to Nolio API is granted, you will be able to test in our beta server before going to production. We will communicate the urls with you when granted access
+When access to Nolio API is granted, you will be able to test in our sandbox server before going to production. 
+
+Once you are ready, you can create a an API account upon [www.nolio.io/api](www.nolio.io/api) and use this domain for production.
 
 ## Rate limits
 
