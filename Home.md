@@ -4,7 +4,7 @@
 
 Nolio API was created to allow authenticated external third parties access or push data in Nolio. To use the API you will need the application credentials available on Nolio API Portal
 
-You can test our API on [http://www.sandbox.api.nolio.io](sandbox.api.nolio.io) as soon as you access is granted by our team.
+You can test our API on [sandbox.api.nolio.io](https://www.sandbox.api.nolio.io) as soon as you access is granted by our team.
 
 All requests to the API require a valid OAuth token, which identifies the application and the user account that the application is accessing data on behalf of.
 
