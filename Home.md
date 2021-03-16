@@ -32,7 +32,7 @@ API requests are made using JSON data passing a `Content-Type` of `application/j
 
 ## Production system
 
-Once you have tested your logic upon our sandbox and you are ready, you can create a an API account upon [www.nolio.io/api](https://www.nolio.io/api) and use this domain for production.
+Once you have tested your logic in our sandbox and you are ready, you can create an API account at [www.nolio.io/api](https://www.nolio.io/api) and use this domain for production.
 
 ## Rate limits
 
