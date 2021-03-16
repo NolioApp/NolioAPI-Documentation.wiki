@@ -7,8 +7,8 @@ All metrics value are stored as integers
 | Body fat percent           | 3         | Numeric     | %                  |
 | Max heartrate        | 4         | Numeric     | bpm                |
 | Maximal Aerobic Speed (VMA in French) | 5         | Numeric     | km/h                |
-| Maximal Aerobic Power (PMA in French) | 6         | Numeric     | watt               |
-| FTP                   | 7         | Numeric     | watt               |
+| Maximal Aerobic Power (PMA in French) | 6         | Numeric     | watts               |
+| FTP                   | 7         | Numeric     | watts               |
 | VO2MAX                | 8         | Numeric     | ml/min/kg          |
 | Resting heartrate    | 9         | Numeric     | bpm                |
-| rFTP (running FTP)   | 28        | Numeric     | watt |
+| rFTP (running FTP)   | 28        | Numeric     | watts |
