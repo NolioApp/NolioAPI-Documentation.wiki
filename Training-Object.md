@@ -54,8 +54,13 @@
 | Parameter      | Type    | Unit         |
 |----------------|---------|--------------|
 | stream_heartrate | Float |  bpm | 
-| stream_heartrate | Float |  bpm | 
-| stream_heartrate | Float |  bpm | 
+| stream_torque | Float |  N.m | 
+| stream_watts | Float |  W | 
+| stream_cadence | Float |  rpm or ppm | 
+| stream_pace | Float |  meters per second | 
+| stream_altitude | Float |  meters | 
+| stream_distance | Float |  meters | 
+| stream_time | Float |  seconds | 
 
 ## Sport map
 | Nolio Sport          | Sport Id |
