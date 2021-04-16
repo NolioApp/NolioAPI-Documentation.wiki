@@ -9,6 +9,7 @@
 * [**POST** /update/metric/](Metrics-Create-or-Update)
 
 ## Workouts
+* [**GET** /get/training/](Training-Get)
 * [**POST** /create/training/](Manual-Training-Create)
 * [**POST** /update/training/](Training-Update)
 
