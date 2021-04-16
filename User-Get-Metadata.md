@@ -4,10 +4,14 @@
   - **/get/user/meta/**
   - HTTP Method: **GET**
 
+Parameters :
+
+* limit: integer, optional, default = 15 : max numbers of values returned for each metrics type
+
 Example:
 ```
 Production:
-https://www.nolio.io/api/get/user/meta/
+https://www.nolio.io/api/get/user/meta/?limit=20
 ```
 
 Returns: An athlete’s metadata (goals & metrics)
