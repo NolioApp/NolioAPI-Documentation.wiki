@@ -20,7 +20,6 @@
 
 # Training map (for retrieving)
 
-
 | Parameter      | Type    | Unit         | Comment  |
 |----------------|---------|--------------|----------|
 | nolio_id       | Integer |              | can be used for other endpoint where <nolio_id> is required     |
@@ -43,6 +42,8 @@
 | rftp | Float | W       |          |
 | weight | Float | kg   |  User weight     |
 | critical_power | Float | W       |          |
+| wbal | Float | J       |          |
+| file_url | Url | J       | Url to download the .fit or .tcx associated to the workout, **valid only for one hour**         |
 | planned_name | String |  |  Planned workout name        |
 | planned_sport | String |  | Planned workout sport name         |
 | planned_sport_id | Integer |  | Planned workout Nolio sport_id       |
