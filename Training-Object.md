@@ -3,7 +3,7 @@
 * [Feeling map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#feeling-map)
 * [RPE map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#rpe-map)
 
-# Training map
+# Training map (for manual creation)
 
 | Parameter      | Type    | Unit         | Required |
 |----------------|---------|--------------|----------|
@@ -17,6 +17,37 @@
 | rpe            | Integer | from 1 to 10 |          |
 | distance       | Integer | kilometers   |          |
 | elevation_gain | Integer | meters       |          |
+
+# Training map (for retrieving)
+
+
+| Parameter      | Type    | Unit         | Comment  |
+|----------------|---------|--------------|----------|
+| nolio_id       | Integer |              | can be used for other endpoint where <nolio_id> is required     |
+| name           | String  |              |      |
+| sport           | String  |              |      |
+| sport_id           | Integer  |              | Nolio sport_id   |
+| date_start     | Date    |              | YYYY-MM-DD format |
+| description    | String  |              |          |
+| duration       | Integer | seconds      |          |
+| distance       | Integer | kilometers   |          |
+| rpe            | Integer | from 1 to 10 |          |
+| feeling        | Integer | from 1 to 5  |          |
+| elevation_gain | Integer | meters       |          |
+| load_foster | Integer |        |          |
+| load_coggan | Integer |        |          |
+| rest_hr_user | Integer | bpm       | Workout user resting heartrate (not during the workout)        |
+| max_hr_user | Integer | bpm       | Workout user maximum heartrate (not during the workout)      |
+| np | Integer | W       | Power adjusted         |
+| ftp | Integer | W       |          |
+| rftp | Integer | W       |          |
+| weight | Integer | kg   |  User weight     |
+| critical_power | Integer | W       |          |
+| planned_name | String |  |  Planned workout name        |
+| planned_sport | String |  | Planned workout sport name         |
+| planned_sport_id | Integer |  | Planned workout Nolio sport_id       |
+| planned_description | String |  | Planned workout description       |
+| planned_load_coggan | Integer |  | Planned workout Coggan load       |
 
 # Sport map
 | Nolio Sport          | Sport Id |
