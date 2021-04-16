@@ -50,6 +50,13 @@
 | planned_description | String |  | Planned workout description       |
 | planned_load_coggan | Float |  | Planned workout Coggan load       |
 
+# Training map streams
+| Parameter      | Type    | Unit         |
+|----------------|---------|--------------|
+| stream_heartrate | Float |  bpm | 
+| stream_heartrate | Float |  bpm | 
+| stream_heartrate | Float |  bpm | 
+
 ## Sport map
 | Nolio Sport          | Sport Id |
 |----------------------|----------|
