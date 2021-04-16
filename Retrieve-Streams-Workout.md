@@ -6,7 +6,7 @@
 
 Parameters :
 
-    id: integer, required : nolio_id workout
+    id: integer, required (nolio_id workout)
 
 nolio_id can be retrieve through [/get/training/](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Retrieve-Workout) endpoint
 
