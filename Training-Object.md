@@ -3,7 +3,7 @@
 * [Feeling map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#feeling-map)
 * [RPE map](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#rpe-map)
 
-# Training map (for manual creation)
+## Training map (for manual creation)
 
 | Parameter      | Type    | Unit         | Required |
 |----------------|---------|--------------|----------|
@@ -18,7 +18,7 @@
 | distance       | Integer | kilometers   |          |
 | elevation_gain | Integer | meters       |          |
 
-# Training map (for retrieving)
+## Training map (for retrieving)
 
 | Parameter      | Type    | Unit         | Comment  |
 |----------------|---------|--------------|----------|
@@ -50,7 +50,7 @@
 | planned_description | String |  | Planned workout description       |
 | planned_load_coggan | Float |  | Planned workout Coggan load       |
 
-# Sport map
+## Sport map
 | Nolio Sport          | Sport Id |
 |----------------------|----------|
 | XC ski - Classic     | 3        |
@@ -89,7 +89,7 @@
 | OCR running          | 53       |
 | Tennis               | 59       |
 
-# Feeling map
+## Feeling map
 
 | 1 | Very weak |
 |---|-----------|
@@ -98,7 +98,7 @@
 | 4 | Good      |
 | 5 | Strong    |
 
-# Rpe map
+## Rpe map
 
 | 1  | Very easy |
 |----|-----------|
