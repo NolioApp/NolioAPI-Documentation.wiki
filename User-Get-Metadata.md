@@ -10,7 +10,7 @@ Production:
 https://www.nolio.io/api/get/user/meta/
 ```
 
-Returns: An athlete’s meta data (goals & metrics)
+Returns: An athlete’s metadata (goals & metrics)
 ```json
 {
   "goals": [
