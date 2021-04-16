@@ -10,8 +10,8 @@
 
 ## Workouts
 * [**GET** /get/training/](Training-Get)
-* [**POST** /create/training/](Manual-Training-Create)
-* [**POST** /update/training/](Training-Update)
+* [**POST** /create/training/](Manual-Workout-Create)
+* [**POST** /update/training/](Workout-Update)
 
 ## Objects
 * [**Metric**](Metric-Object)
