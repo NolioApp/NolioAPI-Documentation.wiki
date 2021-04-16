@@ -6,7 +6,7 @@
 
 Parameters :
 
-* limit: integer, optional, default = 15 : max numbers of values returned for each metrics type
+* limit: integer, optional, default = 15 : maximum number of values returned for each metrics type
 
 Example:
 ```
