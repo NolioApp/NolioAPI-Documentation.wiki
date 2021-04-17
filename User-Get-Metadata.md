@@ -18,7 +18,7 @@ Returns: An athlete’s metadata (goals & metrics)
 
 **Duration** are in **seconds**
 
-**Distance** are in **kms**
+**Distance** are in **km**
 
 **Date** are in **YYYT-MM-JJ** format
 
