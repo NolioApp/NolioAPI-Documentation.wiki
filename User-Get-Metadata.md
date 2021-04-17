@@ -16,9 +16,7 @@ https://www.nolio.io/api/get/user/meta/?limit=20
 
 Returns: An athlete’s metadata (goals & metrics)
 
-**Duration** are in **seconds**
-
-**Distance** are in **km**
+See [Training](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object)
 
 **Date** are in **YYYT-MM-JJ** format
 
