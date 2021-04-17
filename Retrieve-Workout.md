@@ -17,6 +17,8 @@ Production:
 https://www.nolio.io/api/get/training/?limit=2
 ```
 
+See [Training](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object)
+
 Returns: An athlete’s workouts
 ```json
 [
