@@ -27,6 +27,7 @@
 | sport           | String  |              |      |
 | sport_id           | Integer  |              | Nolio sport_id   |
 | date_start     | Date    |              | YYYY-MM-DD format |
+| hour_start     | Date    |              | HH:MM:SS format |
 | description    | String  |              |          |
 | duration       | Integer | seconds      |          |
 | distance       | Float | kilometers   |          |
