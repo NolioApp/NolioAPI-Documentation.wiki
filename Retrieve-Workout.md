@@ -7,6 +7,9 @@
 Parameters :
 
     limit: integer, optional, default = 30 : maximum number of workouts returned
+    from: string, optional, date format: "YYYY-MM-DD" : get all workouts after this date
+    to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all workouts before this date
+
 
 Returned workouts are ordered from the last one
 
@@ -14,7 +17,7 @@ Returned workouts are ordered from the last one
 Example:
 ```
 Production:
-https://www.nolio.io/api/get/training/?limit=2
+https://www.nolio.io/api/get/training/?from=2021-04-03&to=2021-04-04&limit=2
 ```
 
 See [Training](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object)
