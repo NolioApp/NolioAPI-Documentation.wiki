@@ -1,4 +1,4 @@
-# API Authentication & Authorization
+# API Authentication & Authorization test
 Nolio API uses the OAuth 2.0 protocol for authentication and authorization. Each application is assigned a `client_id` and `client_secret` and scopes that are authorized on the platform. Your application can then request authorization for a user. Once the user has granted authorization, the system will issue _short lived per user access and refresh tokens. The access token is used by your application to make requests until it expires and the refresh token is used to get an un updated access token.
 
 ![](https://developer.withings.com/oauth2/img/OauthDiagram.jpg)
