@@ -7,8 +7,8 @@
 Parameters :
 
 * limit: integer, optional, default = 15 : maximum number of values returned for each metrics type
-* from: string, optional, date format: "YYYY-MM-DD" : get all workouts after this date
-* to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all workouts before this date
+* from: string, optional, date format: "YYYY-MM-DD" : get all metrics after this date
+* to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all metrics before this date
 
 
 Example:
