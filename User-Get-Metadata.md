@@ -23,6 +23,8 @@ See [Training](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-
 
 **Date** are in **YYYT-MM-JJ** format
 
+**Hours** are in **HH:MM** format with H in [0..24] & M in [0..59]
+
 ```json
 {
    "goals":[
