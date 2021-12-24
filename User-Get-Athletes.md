@@ -15,9 +15,14 @@ https://www.nolio.io/api/get/athletes/?wants_coach=false
 
 Returns: Athlete’s profile
 ```json
-{
+[{
  "nolio_id": 1,
  "name": "Vincent Luis"
+},
+{
+ "nolio_id": 2,
+ "name": "Ugo Ferrari"
 }
+]
 
 ```
