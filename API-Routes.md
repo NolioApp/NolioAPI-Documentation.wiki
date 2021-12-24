@@ -1,6 +1,7 @@
 ## User
 * [**GET** /get/user/](User-Get-Profile)
 * [**GET** /get/user/meta/](User-Get-Metadata)
+* [**GET** /get/athletes/](User-Get-Athletes)
 
 ## File
 * [**POST** /upload/file/](File-Upload)
