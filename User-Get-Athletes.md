@@ -22,7 +22,6 @@ Returns: Athlete’s profile
 {
  "nolio_id": 2,
  "name": "Ugo Ferrari"
-}
-]
+}]
 
 ```
