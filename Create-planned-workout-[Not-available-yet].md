@@ -1,7 +1,7 @@
 Create planned training
 
 #### Endpoint:
-  - **/create/planned_training/**
+  - **/create/planned/training/**
   - HTTP Method: **POST**
 
 Example:
