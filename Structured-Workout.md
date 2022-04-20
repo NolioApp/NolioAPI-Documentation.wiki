@@ -1,6 +1,6 @@
 **Format type: json**
 
-```
+``` json
 {
   "StructuredWorkout": [
     {
