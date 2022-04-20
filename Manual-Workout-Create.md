@@ -28,7 +28,7 @@ Example:
     "id_partner": 1,
     "sport_id": 1,
     "name": "my manual training",
-    "date_start": "2020-08-01 14:54:33",
+    "date_start": "2020-08-01",
     "duration": 36000,
     "feeling": 2,
     "rpe": 5,
