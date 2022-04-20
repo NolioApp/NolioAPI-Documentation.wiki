@@ -15,6 +15,7 @@ Parameters :
 * sport_id: integer, required. The id of the [Nolio sport](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#sport-map)
 * name: string, optional.
 * date_start: string, optional. date of the metric. YYYY-MM-DD format 
+* description: string, optional.
 * duration: integer, optional. Duration of training in seconds.
 * feeling : integer, optional. [Nolio feeling](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#feeling-map)
 * rpe : integer, optional. [Nolio rpe](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#rpe-map)
@@ -28,6 +29,7 @@ Example:
     "sport_id": 1,
     "name": "my manual training",
     "date_start": "2020-08-01 14:54:33",
+    "description": "A recovery workout"
     "duration": 36000,
     "feeling": 2,
     "rpe": 5,
