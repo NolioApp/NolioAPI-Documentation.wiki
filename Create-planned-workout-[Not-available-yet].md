@@ -28,7 +28,7 @@ Example:
     "id_partner": 1,
     "sport_id": 1,
     "name": "my planned training",
-    "date_start": "2022-08-01 14:54:33",
+    "date_start": "2022-08-01",
     "duration": 36000,
     "rpe": 5,
     "distance": 50,
