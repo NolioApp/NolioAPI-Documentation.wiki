@@ -9,8 +9,8 @@
       "StepDurationValue": 600,
       "Type": "Step",
       "TargetType": "Power",
-      "TargetValueMin": "200",
-      "TargetValueMax": "250",
+      "TargetValueMin": 200,
+      "TargetValueMax": 250,
       "OpenDuration": true
     },
     {
@@ -23,8 +23,8 @@
           "StepDurationValue": 180,
           "Type": "Step",
           "TargetType": "Power",
-          "TargetValueMin": "300",
-          "TargetValueMax": "350"
+          "TargetValueMin": 300,
+          "TargetValueMax": 350
         },
         {
           "IntensityType": "Rest",
@@ -41,8 +41,8 @@
       "StepDurationValue": 5000,
       "Type": "Step",
       "TargetType": "Heartrate",
-      "TargetValueMin": "100",
-      "TargetValueMax": "150",
+      "TargetValueMin": 100,
+      "TargetValueMax": 150,
       "OpenDuration": true
     }
   ]
