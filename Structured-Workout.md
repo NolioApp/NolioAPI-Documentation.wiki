@@ -80,7 +80,7 @@
    * StepDurationValue is in meter or second
    * Heart Rate in bpm
    * Power in watt
-   * Speed in meter per second
+   * Speed in kilometer per hour
    * Pace in meter per second
    * Cadence in rpm
 
