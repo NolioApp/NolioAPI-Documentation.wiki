@@ -1,4 +1,4 @@
-Create planned training
+Create planned training [Not available in production API yet]
 
 #### Endpoint:
   - **/create/planned/training/**
