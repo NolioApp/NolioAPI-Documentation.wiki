@@ -5,7 +5,7 @@ Example 1
 {
   "structured_workout": [
     {
-      "intensity_type": "warmUp",
+      "intensity_type": "warmup",
       "step_duration_type": "duration",
       "step_duration_value": 600,
       "type": "step",
@@ -37,7 +37,7 @@ Example 1
       ]
     },
     {
-      "intensity_type": "coolDown",
+      "intensity_type": "cooldown",
       "step_duration_type": "distance",
       "step_duration_value": 5000,
       "type": "step",
@@ -50,16 +50,14 @@ Example 1
 }
 ```
 
-
-
 1. Valid Enum Values
    * intensity_type: 
-     * warmUp
-     * coolDown
+     * warmup
+     * cooldown
      * active
      * rest
-     * rampUp
-     * rampDown
+     * ramp_up
+     * ramp_down
 
    * step_duration_type:
      * duration
@@ -74,7 +72,7 @@ Example 1
      * speed
      * power
      * heartrate
-     * noTarget
+     * no_target
 
 2. Units
 
@@ -88,7 +86,7 @@ Example 1
 3. Notes
 
    * step_duration_value values are integers.
-   * If target_type is not "noTarget", target_value_max is mandatory, but target_value_min is optional. If both target_value_min and target_value_max are completed, target will be a range of [target_value_min, target_value_max], otherwise it will be a target of target_value_max
+   * If target_type is not "no_target", target_value_max is mandatory, but target_value_min is optional. If both target_value_min and target_value_max are completed, target will be a range of [target_value_min, target_value_max], otherwise it will be a target of target_value_max
    * For open duration steps you can add "open_duration" : true to a step.
 
      
