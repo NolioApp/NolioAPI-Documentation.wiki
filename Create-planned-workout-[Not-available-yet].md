@@ -26,7 +26,7 @@ Example:
 ```json
   {
     "id_partner": 1,
-    "sport_id": 1,
+    "sport_id": 23,
     "name": "my planned training",
     "date_start": "2022-08-01",
     "duration": 36000,
