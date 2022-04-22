@@ -20,7 +20,7 @@ Parameters :
 * rpe : integer, optional. [Nolio rpe](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#rpe-map)
 * distance : integer, optional. distance in km
 * elevation_gain : integer, optional. elevation gain in m
-* structured_workout : Array, optional. see [Structured workout]
+* structured_workout : Array, optional. see [Structured workout](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Structured-Workout)
 
 Example:
 ```json
