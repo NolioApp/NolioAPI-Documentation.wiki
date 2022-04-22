@@ -88,7 +88,7 @@ Example 1
 3. Notes
 
    * StepDurationValue values are integers.
-   * If TargetType is not "NoTarget", TargetValueMin is mandatory, but TargetValueMin is optional. If both TargetValueMin and TargetValueMax are completed, target will be a range of [TargetValueMin, TargetValueMax], otherwise it will be a target of TargetValueMax
+   * If TargetType is not "NoTarget", TargetValueMax is mandatory, but TargetValueMin is optional. If both TargetValueMin and TargetValueMax are completed, target will be a range of [TargetValueMin, TargetValueMax], otherwise it will be a target of TargetValueMax
    * For open duration steps you can add "OpenDuration" : true to a step.
 
      
