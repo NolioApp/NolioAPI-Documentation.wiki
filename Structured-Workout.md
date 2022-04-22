@@ -3,48 +3,48 @@
 Example 1
 ``` json
 {
-  "StructuredWorkout": [
+  "structured_workout": [
     {
-      "IntensityType": "WarmUp",
-      "StepDurationType": "Duration",
-      "StepDurationValue": 600,
-      "Type": "Step",
-      "TargetType": "Power",
-      "TargetValueMin": 200,
-      "TargetValueMax": 250,
-      "OpenDuration": true
+      "intensity_type": "WarmUp",
+      "step_duration_type": "Duration",
+      "step_duration_value": 600,
+      "type": "Step",
+      "target_type": "Power",
+      "target_value_min": 200,
+      "target_value_max": 250,
+      "open_duration": true
     },
     {
-      "Type": "Repetition",
-      "Value": 3,
-      "Steps": [
+      "type": "Repetition",
+      "value": 3,
+      "steps": [
         {
-          "IntensityType": "Active",
-          "StepDurationType": "Duration",
-          "StepDurationValue": 180,
-          "Type": "Step",
-          "TargetType": "Power",
-          "TargetValueMin": 300,
-          "TargetValueMax": 350
+          "intensity_type": "Active",
+          "step_duration_type": "Duration",
+          "step_duration_value": 180,
+          "type": "Step",
+          "target_type": "Power",
+          "target_value_min": 300,
+          "target_value_max": 350
         },
         {
-          "IntensityType": "Rest",
-          "StepDurationType": "Duration",
-          "StepDurationValue": 180,
-          "Type": "Step",
-          "TargetType": "NoTarget"
+          "intensity_type": "Rest",
+          "step_duration_type": "Duration",
+          "step_duration_value": 180,
+          "type": "Step",
+          "target_type": "NoTarget"
         }
       ]
     },
     {
-      "IntensityType": "CoolDown",
-      "StepDurationType": "Distance",
-      "StepDurationValue": 5000,
-      "Type": "Step",
-      "TargetType": "Heartrate",
-      "TargetValueMin": 100,
-      "TargetValueMax": 150,
-      "OpenDuration": true
+      "intensity_type": "CoolDown",
+      "step_duration_type": "Distance",
+      "step_duration_value": 5000,
+      "type": "Step",
+      "target_type": "Heartrate",
+      "target_value_min": 100,
+      "target_value_max": 150,
+      "open_duration": true
     }
   ]
 }
@@ -53,7 +53,7 @@ Example 1
 
 
 1. Valid Enum Values
-   * IntensityType: 
+   * intensity_type: 
      * WarmUp
      * CoolDown
      * Active
@@ -61,15 +61,15 @@ Example 1
      * RampUp
      * RampDown
 
-   * StepDurationType:
+   * step_duration_type:
      * Duration
      * Distance
 
-   * Type:
+   * type:
      * Repetition
      * Step
 
-   * TargetType
+   * target_type
      * Pace
      * Speed
      * Power
@@ -78,7 +78,7 @@ Example 1
 
 2. Units
 
-   * StepDurationValue is in meter or second
+   * step_duration_value is in meter or second
    * Heart Rate in bpm
    * Power in watt
    * Speed in kilometer per hour
@@ -87,9 +87,9 @@ Example 1
 
 3. Notes
 
-   * StepDurationValue values are integers.
-   * If TargetType is not "NoTarget", TargetValueMax is mandatory, but TargetValueMin is optional. If both TargetValueMin and TargetValueMax are completed, target will be a range of [TargetValueMin, TargetValueMax], otherwise it will be a target of TargetValueMax
-   * For open duration steps you can add "OpenDuration" : true to a step.
+   * step_duration_value values are integers.
+   * If target_type is not "NoTarget", target_value_max is mandatory, but target_value_min is optional. If both target_value_min and target_value_max are completed, target will be a range of [target_value_min, target_value_max], otherwise it will be a target of target_value_max
+   * For open duration steps you can add "open_duration" : true to a step.
 
      
 
