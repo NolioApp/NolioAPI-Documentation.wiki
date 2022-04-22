@@ -18,3 +18,4 @@
 ## Objects
 * [**Metric**](Metric-Object)
 * [**Training**](Training-Object)
+* [**Structured Workout**](Structured-Workout)
