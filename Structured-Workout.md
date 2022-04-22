@@ -16,7 +16,7 @@ Example 1
     },
     {
       "Type": "Repetition",
-      "Value": "3",
+      "Value": 3,
       "Steps": [
         {
           "IntensityType": "Active",
