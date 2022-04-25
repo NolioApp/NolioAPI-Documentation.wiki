@@ -32,7 +32,7 @@ Example 1
           "step_duration_type": "duration",
           "step_duration_value": 180,
           "type": "step",
-          "target_type": "noTarget"
+          "target_type": "no_target"
         }
       ]
     },
