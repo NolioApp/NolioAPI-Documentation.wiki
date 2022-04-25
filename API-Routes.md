@@ -15,6 +15,7 @@
 * [**POST** /create/training/](Manual-Workout-Create)
 * [**POST** /update/training/](Workout-Update)
 * [**POST** /create/planned/training/](Manual-planned-workout-create)
+* [**POST** /update/planned/training/](Manual-planned-workout-update)
 
 ## Objects
 * [**Metric**](Metric-Object)
