@@ -76,12 +76,14 @@ Example 1
 
 2. Units
 
-   * step_duration_value is in meter or second
-   * Heart Rate in bpm
-   * Power in watt
-   * Speed in kilometer per hour
-   * Pace in meter per second
-   * Cadence in rpm
+|||
+|----------|:-------------:|
+| step_duration_value |  meter or second |
+| heartrate |    bpm   |
+| power | W |
+| speed | km/h |
+| pace | mps (meters/s)|
+| cadence | rpm |
 
 3. Notes
 
