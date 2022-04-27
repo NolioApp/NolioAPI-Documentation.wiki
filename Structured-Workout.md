@@ -12,7 +12,8 @@ Example 1
       "target_type": "power",
       "target_value_min": 200,
       "target_value_max": 250,
-      "open_duration": true
+      "open_duration": true,
+      "comment": "Hello world\nFrom API"
     },
     {
       "type": "repetition",
@@ -87,9 +88,10 @@ Example 1
 
 3. Notes
 
-   * step_duration_value values are integers.
+   * **step_duration_value** values are integers.
    * If target_type is not "no_target", target_value_max is mandatory, but target_value_min is optional. If both target_value_min and target_value_max are completed, target will be a range of [target_value_min, target_value_max], otherwise it will be a target of target_value_max
    * For open duration steps you can add "open_duration" : true to a step.
+   * You can add linebreaks on the comment field with \n
 
      
 
