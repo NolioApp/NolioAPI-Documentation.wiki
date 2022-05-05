@@ -1,5 +1,4 @@
-Create planned training [Not available in production API yet]
-
+Create planned training
 #### Endpoint:
   - **/create/planned/training/**
   - HTTP Method: **POST**
