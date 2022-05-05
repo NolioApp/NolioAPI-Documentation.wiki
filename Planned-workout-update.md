@@ -1,5 +1,4 @@
-Update planned training [Not available in production API yet]
-
+Update planned training
 #### Endpoint:
   - **/update/planned/training/**
   - HTTP Method: **POST**
