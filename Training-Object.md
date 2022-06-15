@@ -81,7 +81,7 @@
 | Swimming             | 19       |
 | Strength             | 20       |
 | Stretching           | 21       |
-| Running              | 23 or 2 (legacy) |
+| Running              | 2        |
 | Treadmill            | 24       |
 | Kayaking - Sea       | 26       |
 | Kayaking - River     | 27       |
