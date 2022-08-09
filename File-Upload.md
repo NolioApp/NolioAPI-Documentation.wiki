@@ -11,7 +11,7 @@ https://www.nolio.io/api/upload/file/
 ```
 Parameters :
 
-* id_partner: integer, required. An unique id for the training
+* id_partner: string, required. A unique id for the training across all your application
 * format: string, required. Must be `fit` or `tcx`
 * data: string, required.
   - **Base64** encoded file contents.
