@@ -6,7 +6,7 @@ Update planned training
 Example:
 ```
 Production:
-https://www.nolio.io/api/update/planned_training/
+https://www.nolio.io/api/update/planned/training/
 ```
 Parameters :
 
