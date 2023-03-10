@@ -6,7 +6,7 @@ Create planned training
 Example:
 ```
 Production:
-https://www.nolio.io/api/create/planned_training/
+https://www.nolio.io/api/create/planned/training/
 ```
 Parameters :
 
