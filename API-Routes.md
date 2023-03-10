@@ -14,8 +14,13 @@
 * [**GET** /get/training/streams/](Retrieve-Streams-Workout)
 * [**POST** /create/training/](Manual-Workout-Create)
 * [**POST** /update/training/](Workout-Update)
+* [**POST** /delete/training/](Workout-Delete)
 * [**POST** /create/planned/training/](Planned-workout-create)
 * [**POST** /update/planned/training/](Planned-workout-update)
+* [**POST** /delete/planned/training/](Planned-workout-delete)
+* [**POST** /create/planned/competition/](Competition-workout-create)
+* [**POST** /update/planned/competition/](Competition-workout-update)
+* [**POST** /delete/planned/competition/](Competition-workout-delete)
 
 ## Objects
 * [**Metric**](Metric-Object)
