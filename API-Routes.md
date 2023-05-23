@@ -10,7 +10,8 @@
 * [**POST** /update/metric/](Metrics-Create-or-Update)
 
 ## Workouts
-* [**GET** /get/training/](Retrieve-Workout)
+* [**GET** /get/training/](Retrieve-Workouts)
+* [**GET** /get/planned/training/](Retrieve-Planned-Workouts)
 * [**GET** /get/training/streams/](Retrieve-Streams-Workout)
 * [**POST** /create/training/](Workout-Create)
 * [**POST** /update/training/](Workout-Update)
