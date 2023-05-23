@@ -40,7 +40,7 @@ Returns: An athlete’s planned workouts
     "elevation_loss": 0,
     "load_foster": 0,
     "load_coggan": 0,
-    "is_competition": True
+    "is_competition": true
   },
   {
     "nolio_id": 6688556,
@@ -57,7 +57,7 @@ Returns: An athlete’s planned workouts
     "elevation_loss": 0,
     "load_foster": 0,
     "load_coggan": 27.0,
-    "is_competition": False,
+    "is_competition": false,
     "structured_workout": [
       {
         "step_duration_type": "distance",
@@ -106,7 +106,7 @@ Returns: An athlete’s planned workouts
     "elevation_loss": 0,
     "load_foster": 400.0,
     "load_coggan": 80.0,
-    "is_competition": False,
+    "is_competition": false,
     "structured_workout": [
       {
         "step_duration_type": "duration",
