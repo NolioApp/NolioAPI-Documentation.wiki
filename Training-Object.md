@@ -51,6 +51,27 @@
 | planned_description | String |  | Planned workout description       |
 | planned_load_coggan | Float |  | Planned workout Coggan load       |
 
+
+## Planned Training map (for retrieving)
+
+| Parameter      | Type    | Unit         | Comment  |
+|----------------|---------|--------------|----------|
+| nolio_id       | Integer |              | can be used for other endpoint where <nolio_id> is required     |
+| name           | String  |              |      |
+| sport           | String  |              |      |
+| sport_id           | Integer  |              | Nolio sport_id   |
+| date_start     | Date    |              | YYYY-MM-DD format |
+| hour_start     | Date    |              | HH:MM:SS format |
+| description    | String  |              |          |
+| duration       | Integer | seconds      |          |
+| distance       | Float | kilometers   |          |
+| rpe            | Integer | from 1 to 10 |          |
+| elevation_gain | Integer | meters       |          |
+| load_foster | Float |        |          |
+| load_coggan | Float |        |          |
+| structured_workout | [Structured_workout](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Structured-Workout) |        |          |
+
+
 ## Training map streams
 | Parameter      | Type    | Unit         |
 |----------------|---------|--------------|
