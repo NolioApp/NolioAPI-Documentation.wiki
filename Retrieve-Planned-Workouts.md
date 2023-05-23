@@ -26,60 +26,135 @@ Returns: An athlete’s planned workouts
 ```json
 [
   {
-    "nolio_id": 4998195,
-    "name": "CaP - Fartleck Trail",
-    "sport": "Running",
-    "sport_id": 2,
-    "date_start": "2021-04-04",
-    "duration": 4109,
-    "distance": 11.97,
-    "rpe": 5,
-    "feeling": 4,
-    "description": "The place to be",
-    "load_foster": 342.4166666666667,
-    "load_coggan": 68.48333333333332,
-    "rest_hr_user": 50,
-    "rest_max_user": 190,
-    "np": 0,
-    "ftp": 305.0,
-    "rftp": 0,
-    "weight": 66.0,
-    "critical_power": 303.0,
-    "wbal": 22000.0,
-    "file_url": "<file_url>",
-    "planned_name": "CaP - Fartleck Trail",
-    "planned_sport": "Running",
-    "planned_sport_id": 2,
-    "planned_description": "",
-    "planned_load_coggan": 0
+    "nolio_id": 6688558,
+    "name": "50km bretagne",
+    "sport": "Trail",
+    "sport_id": 52,
+    "date_start": "2023-03-25",
+    "hour_start": "",
+    "duration": 0,
+    "distance": 0,
+    "rpe": 0,
+    "description": "",
+    "elevation_gain": 0,
+    "elevation_loss": 0,
+    "load_foster": 0,
+    "load_coggan": 0
   },
   {
-    "nolio_id": 4986055,
-    "name": "Bike",
-    "sport": "Bike",
-    "sport_id": 14,
-    "date_start": "2021-04-03",
-    "duration": 12965,
-    "distance": 77.71,
-    "rpe": 3,
-    "feeling": 4,
+    "nolio_id": 6688556,
+    "name": "LIT 12km",
+    "sport": "Course à pied",
+    "sport_id": 2,
+    "date_start": "2023-03-23",
+    "hour_start": "",
+    "duration": 0,
+    "distance": 12.0,
+    "rpe": 2,
     "description": "",
-    "load_foster": 648.25,
-    "load_coggan": 131.65223201172338,
-    "rest_hr_user": 50,
-    "rest_max_user": 180,
-    "np": 184.40765380859375,
-    "ftp": 305.0,
-    "rftp": 0,
-    "weight": 66.0,
-    "critical_power": 303.0,
-    "wbal": 22000.0,
-    "file_url": "<file_url>",
-    "planned_name": "Bike",
-    "planned_sport": "Bike,
-    "planned_sport_id": 14,
-    "planned_description": "",
-    "planned_load_coggan": 0
+    "elevation_gain": 0,
+    "elevation_loss": 0,
+    "load_foster": 0,
+    "load_coggan": 27.0,
+    "structured_workout": [
+      {
+        "step_duration_type": "distance",
+        "step_duration_value": 3000,
+        "target_value_max": 3.45303867410221,
+        "target_value_min": 2.5322283610082876,
+        "intensity_type": "warmup",
+        "target_type": "pace"
+      },
+      {
+        "type": "repetition",
+        "value": 3,
+        "steps": [
+          {
+            "step_duration_type": "distance",
+            "open_duration": true,
+            "step_duration_value": 4000,
+            "target_value_max": 4.235727440232044,
+            "target_value_min": 4.05156537761326,
+            "intensity_type": "active",
+            "target_type": "pace"
+          },
+          {
+            "step_duration_type": "distance",
+            "step_duration_value": 500,
+            "target_value_max": 3.6832412523756908,
+            "target_value_min": 2.992633517555249,
+            "target_type": "pace"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "nolio_id": 6688554,
+    "name": "tempo-Z2 (recyclage des lactates)",
+    "sport": "Course à pied",
+    "sport_id": 2,
+    "date_start": "2023-03-21",
+    "hour_start": "",
+    "duration": 4800,
+    "distance": 17.389,
+    "rpe": 5,
+    "description": "But de la séance :\\xa0Cette séance alterne 2 intensités différentes pour accumuler du lactate afin de renforcer la progression et repousser le seuil de fatigue.L'alternance de stimulation à pour but d'améliorer le recyclage du lactate.",
+    "elevation_gain": 0,
+    "elevation_loss": 0,
+    "load_foster": 400.0,
+    "load_coggan": 80.0,
+    "structured_workout": [
+      {
+        "step_duration_type": "duration",
+        "step_duration_value": 900,
+        "target_value_max": 3.45303867410221,
+        "target_value_min": 2.5322283610082876,
+        "target_type": "pace"
+      },
+      {
+        "type": "repetition",
+        "value": 4,
+        "steps": [
+          {
+            "type": "repetition",
+            "value": 4,
+            "steps": [
+              {
+                "step_duration_type": "duration",
+                "step_duration_value": 30,
+                "target_value_max": 5.064456722016575,
+                "target_value_min": 4.6040515654696135,
+                "intensity_type": "active",
+                "target_type": "pace"
+              },
+              {
+                "step_duration_type": "duration",
+                "step_duration_value": 120,
+                "target_value_max": 4.143646408922653,
+                "target_value_min": 3.9134438306491712,
+                "intensity_type": "active",
+                "target_type": "pace"
+              }
+            ]
+          },
+          {
+            "step_duration_type": "duration",
+            "step_duration_value": 300,
+            "target_value_max": 3.45303867410221,
+            "target_value_min": 2.762430939281768,
+            "target_type": "pace"
+          }
+        ]
+      },
+      {
+        "step_duration_type": "duration",
+        "step_duration_value": 300,
+        "target_value_max": 3.45303867410221,
+        "target_value_min": 2.5322283610082876,
+        "target_type": "pace"
+      }
+    ]
   }
 ]
 ```
