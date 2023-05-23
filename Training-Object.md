@@ -50,6 +50,7 @@
 | planned_sport_id | Integer |  | Planned workout Nolio sport_id       |
 | planned_description | String |  | Planned workout description       |
 | planned_load_coggan | Float |  | Planned workout Coggan load       |
+| is_competition | Bool |  | Is the workout flagged as competition or not       |
 
 
 ## Planned Training map (for retrieving)
@@ -69,6 +70,7 @@
 | elevation_gain | Integer | meters       |          |
 | load_foster | Float |        |          |
 | load_coggan | Float |        |          |
+| is_competition | Bool |  | Is the workout flagged as competition or not       |
 | structured_workout | [Structured_workout](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Structured-Workout) |        |          |
 
 
