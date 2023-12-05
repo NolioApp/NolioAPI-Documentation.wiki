@@ -25,23 +25,19 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
   Retrieves the list of participants.
 
 ### Training and Competition
-- **GET `/api/research/trainings/<int:user_id>/`**  
+- **GET `/api/research/<training|competition>/<int:user_id>/`**  
   Retrieves trainings for a specific user.
 
 - **GET `/api/research/training/<int:pk>/streams/`**  
   Retrieves data streams for a specific training.
-- 
-- **GET `/api/research/competitions/<int:user_id>/`**  
-  Retrieves competitions for a specific user.
 
 ### Metrics
 - **GET `/api/research/metrics/<int:user_id>/`**  
   Retrieves metrics for a specific user.
 
 ### Planned Training and Competition
-- **POST `/api/research/create/training/planned/<int:user_id>/`**
-- **POST `/api/research/create/competition/planned/<int:user_id>/`**
-  Creates a planned training (or competition) for a user.  
+- **POST `/api/research/create/<training|competition>/planned/<int:user_id>/`**
+  Creates a planned training or competition for a user.  
   - **Body Parameters:**  
     - `id_partner`: Integer, required.  
     - `name`: String, required.  
@@ -49,13 +45,11 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
     - `date_start`: Date in YYYY-MM-DD format, required.  
     - `plan_id`: Integer, optional.
 
-- **POST `/api/research/update/training/planned/<int:user_id>/`**
-- **POST `/api/research/update/competition/planned/<int:user_id>/`**
+- **POST `/api/research/update/<training|competition>/planned/<int:user_id>/`**
   Updates a planned training for a user.  
   - **Body Parameters:** Similar to create endpoint.
 
-- **POST `/api/research/delete/training/planned/<int:user_id>/`**
-- **POST `/api/research/delete/competition/planned/<int:user_id>/`**
+- **POST `/api/research/delete/<training|competition>/planned/<int:user_id>/`**
   Deletes a planned training for a user.  
   - **Body Parameters:**  
     - `id_partner`: Integer, required.
