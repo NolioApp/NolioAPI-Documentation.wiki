@@ -121,5 +121,3 @@ The API supports a variety of metric types for detailed tracking and analysis. B
 - **Oura Readiness Score**: Readiness score from Oura Ring data.
 - **Whoop Readiness Score**: Readiness score from Whoop data.
 - **Nolio HRV Score**: Heart rate variability score calculated by Nolio.
-
-These metrics offer comprehensive insights into various aspects of an athlete's health, fitness, and performance. They can be used to tailor training programs and monitor progress effectively.
