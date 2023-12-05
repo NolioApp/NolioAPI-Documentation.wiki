@@ -24,14 +24,13 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
 - **GET `/api/research/participants/`**  
   Retrieves the list of participants.
 
-### Trainings
+### Training and Competition
 - **GET `/api/research/trainings/<int:user_id>/`**  
   Retrieves trainings for a specific user.
 
 - **GET `/api/research/training/<int:pk>/streams/`**  
   Retrieves data streams for a specific training.
-
-### Competitions
+- 
 - **GET `/api/research/competitions/<int:user_id>/`**  
   Retrieves competitions for a specific user.
 
@@ -39,8 +38,9 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
 - **GET `/api/research/metrics/<int:user_id>/`**  
   Retrieves metrics for a specific user.
 
-### Planned Trainings and Competitions
-- **POST `/api/research/create/training/planned/<int:user_id>/`**  
+### Planned Training and Competition
+- **POST `/api/research/create/training/planned/<int:user_id>/`**
+- **POST `/api/research/create/competition/planned/<int:user_id>/`**
   Creates a planned training for a user.  
   - **Body Parameters:**  
     - `id_partner`: Integer, required.  
@@ -49,11 +49,13 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
     - `date_start`: Date in YYYY-MM-DD format, required.  
     - `plan_id`: Integer, optional.
 
-- **POST `/api/research/update/training/planned/<int:user_id>/`**  
+- **POST `/api/research/update/training/planned/<int:user_id>/`**
+- **POST `/api/research/update/competition/planned/<int:user_id>/`**
   Updates a planned training for a user.  
   - **Body Parameters:** Similar to create endpoint.
 
-- **POST `/api/research/delete/training/planned/<int:user_id>/`**  
+- **POST `/api/research/delete/training/planned/<int:user_id>/`**
+- **POST `/api/research/delete/competition/planned/<int:user_id>/`**
   Deletes a planned training for a user.  
   - **Body Parameters:**  
     - `id_partner`: Integer, required.
@@ -88,3 +90,42 @@ curl -X POST https://www.nolio.io/api/research/create/training/planned/<user_id>
         "plan_id": 42
     }'
 ```
+
+## Available Metric Types
+
+The API supports a variety of metric types for detailed tracking and analysis. Below is a list of the available metric types:
+
+### Body Metrics
+- **Weight**: Reflects the body weight of the user.
+- **Fat Content**: Indicates the body fat percentage.
+
+### Heart Rate Metrics
+- **Max Heart Rate**: The maximum heart rate achieved.
+- **Max Heart Rate (Bike)**: The maximum heart rate achieved specifically during biking.
+- **Resting Heart Rate**: The heart rate when the user is at rest.
+- **Heart Rate Recovery (HRR)**: Measures the rate of recovery after exercise.
+- **RMSSD**: Root Mean Square of Successive Differences, a measure of heart rate variability.
+
+### Performance Metrics
+- **Maximal Aerobic Speed (VMA)**: Indicates the aerobic capacity during intense exercise.
+- **VO2 Max**: The maximum rate of oxygen consumption measured during incremental exercise.
+- **Maximal Aerobic Power (PMA)**: Indicates the aerobic power.
+- **Functional Threshold Power (FTP)**: The highest power that a user can maintain in a steady state for an hour (for cycling).
+- **Functional Threshold Power (Run)**: Similar to FTP but for running.
+
+### Sleep Metrics
+- **Sleep Duration**: Total duration of sleep.
+- **Sleep Quality Score**: A score representing the overall quality of sleep.
+- **Light Sleep Duration**: Duration of light sleep phase.
+- **Deep Sleep Duration**: Duration of deep sleep phase.
+- **REM Sleep Duration**: Duration of REM (Rapid Eye Movement) sleep phase.
+- **Awake Duration**: Duration of time spent awake during sleep.
+
+### Wellness Metrics
+- **Body Battery Level**: Indicates the body's energy reserves.
+- **Number of Recharges**: The frequency of recharge or rest periods.
+- **Oura Readiness Score**: Readiness score from Oura Ring data.
+- **Whoop Readiness Score**: Readiness score from Whoop data.
+- **Nolio HRV Score**: Heart rate variability score calculated by Nolio.
+
+These metrics offer comprehensive insights into various aspects of an athlete's health, fitness, and performance. They can be used to tailor training programs and monitor progress effectively.
