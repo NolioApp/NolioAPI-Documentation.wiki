@@ -41,7 +41,7 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
 ### Planned Training and Competition
 - **POST `/api/research/create/training/planned/<int:user_id>/`**
 - **POST `/api/research/create/competition/planned/<int:user_id>/`**
-  Creates a planned training for a user.  
+  Creates a planned training (or competition) for a user.  
   - **Body Parameters:**  
     - `id_partner`: Integer, required.  
     - `name`: String, required.  
