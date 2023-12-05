@@ -4,6 +4,21 @@
 
 L'API "Research Project" est conçue pour gérer les participants, les entraînements, les compétitions, et les métriques dans un contexte de recherche sportive. Elle offre des fonctionnalités pour créer, récupérer, mettre à jour, et supprimer des informations liées à ces domaines.
 
+## Sécurité et Authentification
+
+Pour interagir avec l'API "Research Project", il est nécessaire d'inclure un header d'authentification dans chaque requête. Ce mécanisme assure que seuls les utilisateurs autorisés peuvent accéder aux fonctionnalités de l'API.
+
+### Clé Secrète d'API
+
+Chaque requête à l'API doit inclure un header `Authorization` contenant la clé secrète de l'équipe de recherche. Ce processus est géré par le décorateur `research_token` qui valide la clé secrète pour chaque requête.
+
+#### Exemple de Header d'Authentification :
+
+```bash
+curl -X GET https://www.nolio.io/api/research/participants/ \
+    -H "Authorization: Bearer VOTRE_CLÉ_SECRÈTE_ICI"
+```
+
 ## API Endpoints
 
 ### Participants
@@ -54,7 +69,7 @@ L'API "Research Project" est conçue pour gérer les participants, les entraîne
 Pour créer un entraînement planifié, vous pouvez utiliser la commande `curl` suivante :
 
 ```bash
-curl -X POST http://127.0.0.1:8000/api/research/create/training/planned/103/ \
+curl -X POST https://www.nolio.io/api/research/create/training/planned/103/ \
     -H "Content-Type: application/json" \
     -d '{
         "id_partner": 43,
