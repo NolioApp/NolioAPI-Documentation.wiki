@@ -9,6 +9,7 @@ Parameters :
     limit: integer, optional, default = 30 : maximum number of workouts returned
     from: string, optional, date format: "YYYY-MM-DD" : get all workouts after this date
     to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all workouts before this date
+    athlete_id: integer, optional, default = current user. can be used to retrieve data from one of your managed athlete, you can retrieve the ids with the Get_athletes route -> https://github.com/NolioApp/NolioAPI-Documentation/wiki/User-Get-Athletes
 
 
 Returned workouts are ordered from the last one
