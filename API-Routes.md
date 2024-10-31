@@ -26,6 +26,9 @@
 * [**POST** /update/planned/competition/](Competition-workout-update)
 * [**POST** /delete/planned/competition/](Competition-workout-delete)
 
+## Notes
+* [**GET** /get/note/](Retrieve-Note)
+
 ## Objects
 * [**Metric**](Metric-Object)
 * [**Training**](Training-Object)
