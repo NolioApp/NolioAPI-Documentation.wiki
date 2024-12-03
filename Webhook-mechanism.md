@@ -6,7 +6,7 @@ A webhook mechanism is available to avoid query the API to see if there's new da
 
 You can setup the URLs where to receive the events in the Nolio API admin.
 
-There is currently 2 webhooks
+There are currently 2 webhooks
 * One of for events in the achieved Calendar (Training, Note, Competition)
 * One for new metrics
 
