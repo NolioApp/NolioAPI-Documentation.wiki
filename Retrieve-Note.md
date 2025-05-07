@@ -7,6 +7,7 @@
 Parameters :
 
     note_type: string, optional, filter specific note type, see below
+    id: int, optional. if you already have a note id you can put here to get only that note
     limit: integer, optional, default = 30 : maximum number of workouts returned
     from: string, optional, date format: "YYYY-MM-DD" : get all workouts after this date
     to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all workouts before this date
