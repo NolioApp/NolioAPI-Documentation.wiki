@@ -210,6 +210,8 @@ Returns metrics of the athlete.  **Response schema is identical to the Nolio “
 
 All create / update / delete endpoints accept and return the canonical Nolio JSON for the corresponding model.  Only the minimal fields required by the public API are necessary – extra fields are ignored.
 
+See [Planned workout create](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Planned-workout-create)
+
 1. **Create** → `/create/{type}/planned/{user_id}/` – returns `{ "id": <new_id> }`
 2. **Update** → `/update/{type}/planned/{user_id}/` – returns full object
 3. **Delete** → `/delete/{type}/planned/{user_id}/` – returns **201** empty body
