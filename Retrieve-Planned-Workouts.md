@@ -7,6 +7,7 @@
 Parameters :
 
     limit: integer, optional, default = 30 : maximum number of workouts returned
+    id: int, optional. if you already have a planned_training id you can put here to get only that planned training
     from: string, optional, date format: "YYYY-MM-DD" : get all workouts after this date
     to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all workouts before this date
 
