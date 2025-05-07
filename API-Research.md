@@ -130,6 +130,8 @@ Returns every athlete involved in the research project.
 
 Assign / remove users in bulk.
 
+Exemple of body of POST to send
+
 ```json
 {
   "users": [123,456],   // required – participant IDs
@@ -141,7 +143,7 @@ Returns **201** with empty body.
 
 ---
 
-## 3. Event feeds (completed & planned)
+## 3. Achieved & planned calendar events
 
 Replace `{user_id}` with the athlete’s Nolio ID.
 
@@ -225,6 +227,8 @@ where `{type}` is one of `training`, `competition`, `note`.
 | Delete | `POST /delete/trainingplan/{user_id}/{plan_id}/` |
 
 `plan_id` is returned by the create endpoint.
+
+`plan_id` can then be passed to /create/{type}/planned
 
 ---
 
