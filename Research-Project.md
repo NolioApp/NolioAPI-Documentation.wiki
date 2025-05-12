@@ -24,6 +24,59 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
 - **GET `/api/research/participants/`**  
   Retrieves the list of participants.
 
+### Groups
+
+- **`GET /groups/`**
+
+```json
+{
+  "groups": [
+    {
+      "id": 1,
+      "name": "Control",
+      "participants": [123, 456]
+    }
+  ]
+}
+```
+
+- **`POST /update/groups/`**
+
+Assign / remove users in bulk. After the API call, `users` will be in and only in `groups`
+
+Exemple of body of POST to send
+
+```json
+{
+  "users": [123,456],   // required – participant IDs
+  "groups": [1,3]       // required – group IDs
+}
+```
+
+Returns **201** with empty body.
+
+---
+
+### Create message
+
+- **POST `/create/message/`** 
+
+Send messages from the team manager to athletes or groups.
+
+Body parameters:
+
+| Field               | Type   | Required | Notes                      |
+| ------------------- | ------ | -------- | -------------------------- |
+| `content_message`   | string | ✓        | Message body               |
+| `read_only`         | bool   |          | Defaults to `false`        |
+| `send_individually` | bool   |          | `true` → 1 thread per user |
+| `ids_to`            | int[]  | (1)      | Participant IDs            |
+| `ids_group_to`      | int[]  | (1)      | Group IDs                  |
+
+*(1) Exactly **one** of `ids_to` or `ids_group_to` must be provided.*
+
+Returns **201** empty body.
+
 ### Training and Competition
 - **GET `/api/research/<training|competition>/<int:user_id>/`**  
   Retrieves trainings for a specific user.
@@ -31,11 +84,24 @@ curl -X GET https://www.nolio.io/api/research/participants/ \
 - **GET `/api/research/training/<int:pk>/streams/`**  
   Retrieves data streams for a specific training.
 
+### Notes
+- **GET `/api/research/notes/<int:user_id>/`**  
+  Retrieves notes for a specific user.
+
+### Notes planned
+- **GET `/api/research/planned/notes/<int:user_id>/`**  
+  Retrieves notes planned for a specific user.
+
+
 ### Metrics
 - **GET `/api/research/metrics/<int:user_id>/`**  
   Retrieves metrics for a specific user.
 
 ### Planned Training and Competition
+- **GET `/api/research/planned/<training|competition>/<int:user_id>/`**  
+  Retrieves trainings planned for a specific user.
+
+
 - **POST `/api/research/create/<training|competition>/planned/<int:user_id>/`**
   Creates a planned training or competition for a user.  
   - **Body Parameters:**  
