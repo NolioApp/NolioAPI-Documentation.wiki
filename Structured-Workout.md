@@ -1,3 +1,84 @@
+# Nolio Public Workout Format
+
+This format is returned by `wb_nolio_to_public_format(instance)` to expose structured workouts through the Nolio public API.  
+A workout is represented as an **array of steps**, where each step can be one of the following types:  
+- **atomic step**  
+- **repetition**  
+- **exercise**  
+- **superset**  
+
+---
+
+## 1) Atomic step
+
+| field               | type                              | optional | description                                                                 |
+|---------------------|-----------------------------------|----------|-----------------------------------------------------------------------------|
+| step_duration_type  | `"duration" \| "distance"`        | yes      | type of x-axis                                                              |
+| open_duration       | `boolean`                         | yes      | true if `endonlap == "true"`                                                |
+| step_duration_value | `number`                          | yes      | value in seconds or meters                                                  |
+| target_value_max    | `number`                          | yes      | upper bound of the target                                                   |
+| target_value_min    | `number`                          | yes      | lower bound of the target                                                   |
+| rpe                 | `number`                          | yes      | rate of perceived exertion (overrides `target_type`)                        |
+| rir                 | `number`                          | yes      | repetitions in reserve                                                      |
+| intensity_type      | `string`                          | yes      | normalized intensity (via `get_intensity`)                                  |
+| target_type         | `string`                          | yes      | type of target: may be the `unit`, `"rir"`, `"rpe"`, or a metric (pace, hr) |
+| secondary_step      | `atomic step`                     | yes      | secondary target if provided (e.g., cadence + power)                        |
+| comment             | `string`                          | yes      | free note                                                                   |
+
+---
+
+## 2) Repetition
+
+| field | type          | optional | description                      |
+|-------|---------------|----------|----------------------------------|
+| type  | `"repetition"`| no       | node type                        |
+| value | `number`      | no       | number of repetitions            |
+| steps | `array<step>` | no       | repeated content (any step type) |
+
+---
+
+## 3) Exercise
+
+| field        | type          | optional | description        |
+|--------------|---------------|----------|--------------------|
+| type         | `"exercise"`  | no       | node type          |
+| name         | `string`      | yes      | exercise name      |
+| instructions | `string`      | yes      | exercise notes     |
+| thumbnail_url| `string`      | yes      | thumbnail image    |
+| media_url    | `string`      | yes      | media (e.g., video)|
+| sets         | `array<set>`  | no       | exercise sets      |
+
+### Set (inside `exercise.sets`)
+
+| field       | type                               | optional | description                         |
+|-------------|------------------------------------|----------|-------------------------------------|
+| type        | `"rep" \| "distance" \| "duration"`| no       | set type                            |
+| rest        | `number`                           | yes      | rest time in seconds                 |
+| targets     | `array<atomic step>`               | no       | 1 or 2 targets                      |
+| repetitions | `number`                           | yes      | if `type == "rep"`                   |
+| distance    | `number`                           | yes      | if `type == "distance"` (in meters)  |
+| duration    | `number`                           | yes      | if `type == "duration"` (in seconds) |
+| tempo       | `string`                           | yes      | tempo notation (e.g., `"3-1-2"`)     |
+
+---
+
+## 4) Superset
+
+| field     | type              | optional | description           |
+|-----------|-------------------|----------|-----------------------|
+| type      | `"superset"`      | no       | node type             |
+| exercises | `array<exercise>` | no       | list of exercises     |
+
+
+
+
+
+
+***
+
+
+
+
 **Format type: json**
 
 Example 1
