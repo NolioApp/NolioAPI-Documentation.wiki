@@ -1,6 +1,6 @@
 # Nolio Public Workout Format
 
-This format is returned by `wb_nolio_to_public_format(instance)` to expose structured workouts through the Nolio public API.  
+This format expose structured workouts through the Nolio public API.  
 A workout is represented as an **array of steps**, where each step can be one of the following types:  
 - **atomic step**  
 - **repetition**  
