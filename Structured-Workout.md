@@ -14,7 +14,7 @@ A workout is represented as an **array of steps**, where each step can be one of
 | field               | type                              | optional | description                                                                 |
 |---------------------|-----------------------------------|----------|-----------------------------------------------------------------------------|
 | step_duration_type  | `"duration" \| "distance"`        | yes      | distance or duration                                                        |
-| open_duration       | `boolean`                         | yes      | true if `endonlap == "true"`                                                |
+| open_duration       | `boolean`                         | yes      |                                                 |
 | step_duration_value | `number`                          | yes      | value in seconds or meters                                                  |
 | target_value_max    | `number`                          | yes      | upper bound of the target                                                   |
 | target_value_min    | `number`                          | yes      | lower bound of the target                                                   |
@@ -55,9 +55,9 @@ A workout is represented as an **array of steps**, where each step can be one of
 | type        | `"rep" \| "distance" \| "duration"`| no       | set type                            |
 | rest        | `number`                           | yes      | rest time in seconds                 |
 | targets     | `array<atomic step>`               | no       | 1 or 2 targets                      |
-| repetitions | `number`                           | yes      | if `type == "rep"`                   |
-| distance    | `number`                           | yes      | if `type == "distance"` (in meters)  |
-| duration    | `number`                           | yes      | if `type == "duration"` (in seconds) |
+| repetitions | `number`                           | yes      |                    |
+| distance    | `number`                           | yes      | in meters  |
+| duration    | `number`                           | yes      | in seconds |
 | tempo       | `string`                           | yes      | tempo notation (e.g., `"3-1-2"`)     |
 
 ---
