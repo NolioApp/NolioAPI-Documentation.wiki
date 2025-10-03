@@ -17,6 +17,8 @@ A workout is represented as an **array of steps**, where each step can be one of
 | open_duration       | `boolean`                         | yes      |                                                 |
 | step_duration_value | `number`                          | yes      | value in seconds or meters                                                  |
 | target_value_max    | `number`                          | yes      | upper bound of the target                                                   |
+| step_percent_low    | `number`                          | yes      | lower percent bound of the target                                                   |
+| step_percent_high    | `number`                          | yes      | upper percent bound of the target                                                   |
 | target_value_min    | `number`                          | yes      | lower bound of the target                                                   |
 | rpe                 | `number`                          | yes      | rate of perceived exertion                   |
 | rir                 | `number`                          | yes      | repetitions in reserve (only for Exercise)                                                      |
