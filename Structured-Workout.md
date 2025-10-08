@@ -22,8 +22,10 @@ A workout is represented as an **array of steps**, where each step can be one of
 | target_value_min    | `number`                          | yes      | lower bound of the target                                                   |
 | rpe                 | `number`                          | yes      | rate of perceived exertion                   |
 | rir                 | `number`                          | yes      | repetitions in reserve (only for Exercise)                                                      |
+| manual_values                 | `boolean`                          | yes      | True when values are set manually|
 | intensity_type      | `string`                          | yes      | normalized intensity                                   |
 | target_type         | `string`                          | yes      | type of target: may be the `unit`, `"rir"`, `"rpe"`, or a metric (pace, hr) |
+| name             | `string`                          | yes      | name of the target                                                                |
 | secondary_step      | `atomic step`                     | yes      | secondary target if provided (e.g., cadence + power)                        |
 | comment             | `string`                          | yes      | free note                                                                   |
 
