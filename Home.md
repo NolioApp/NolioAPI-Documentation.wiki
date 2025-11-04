@@ -28,7 +28,7 @@ Accept: application/json
 
 API requests are made using JSON data passing a `Content-Type` of `application/json` and `Accept header` of `application/json`. By default all API requests will return JSON data.
 
-## Sandbox & Production system
+## Production system
 
 When access to Nolio API is granted, you will be able to directly call our production server with your development app. 
 Ask for more informations by [contacting us](https://github.com/NolioApp/NolioAPI-Documentation/wiki/ContactUs)
