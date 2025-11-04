@@ -31,7 +31,7 @@ API requests are made using JSON data passing a `Content-Type` of `application/j
 ## Sandbox & Production system
 
 When access to Nolio API is granted, you will be able to directly call our production server with your development app. 
-If you need, we have a sandbox server to avoid manipulating production data, ask for more informations by [contacting us](https://github.com/NolioApp/NolioAPI-Documentation/wiki/ContactUs)
+Ask for more informations by [contacting us](https://github.com/NolioApp/NolioAPI-Documentation/wiki/ContactUs)
 
 ## Rate limits
 
