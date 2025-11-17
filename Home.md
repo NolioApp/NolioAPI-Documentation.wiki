@@ -72,6 +72,7 @@ The API will respond to requests using HTTP status codes. Below are some common 
 * 4XX - Status codes in the 400 range denote client errors. Common responses include:
 * 400 - Bad request - bad or missing data was passed to the endpoint.
 * 401 - Unauthorized - bad, expired or missing authorization header.
+* 403 - Forbidden - wrong token or other non allowed access
 * 405 - Method not allowed
 * 429 - Too Many Requests - Will trigger if you do more request than your rate limit, please read [Rate limits](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Home/_edit#rate-limits)
 
