@@ -17,7 +17,7 @@
 | `record_type` | **yes** | string | `time` (best value over a duration) or `distance` (best value over a distance) |
 | `from` | no | string | Start date, format `YYYY-MM-DD` |
 | `to` | no | string | End date, format `YYYY-MM-DD` |
-| `sports` | no | string | Comma-separated sport IDs (e.g. `9,23`). If omitted, returns the absolute best across all sports |
+| `sports` | no | string | Comma-separated [sport IDs](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#sport-map) (e.g. `9,23`). If omitted, returns the absolute best across all sports |
 | `items` | no | string | Comma-separated durations in seconds or distances in meters (e.g. `300,1200` for 5min and 20min). If omitted, all available items are returned |
 | `athlete_id` | no | int | For coaches: retrieve records of a managed athlete |
 
