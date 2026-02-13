@@ -15,11 +15,60 @@
 |-----------|----------|------|-------------|
 | `cat` | **yes** | string | Record category. One of: `ppr` (power), `phrr` (heart rate), `par` (pace), `ptr` (torque), `pvar` (vertical ascent speed), `pcadr` (cadence) |
 | `record_type` | **yes** | string | `time` (best value over a duration) or `distance` (best value over a distance) |
-| `from` | no | string | Start date, format `YYYY-MM-DD` |
-| `to` | no | string | End date, format `YYYY-MM-DD` |
+| `from` | no | string | Start date (inclusive), format `YYYY-MM-DD` |
+| `to` | no | string | End date (inclusive), format `YYYY-MM-DD` |
 | `sports` | no | string | Comma-separated [sport IDs](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#sport-map) (e.g. `9,23`). If omitted, returns the absolute best across all sports |
-| `items` | no | string | Comma-separated durations in seconds or distances in meters (e.g. `300,1200` for 5min and 20min). If omitted, all available items are returned |
+| `items` | no | string | Comma-separated durations in seconds or distances in meters. If omitted, all available items are returned. See [Available items](#available-items) below |
 | `athlete_id` | no | int | For coaches: retrieve records of a managed athlete |
+
+## Available items
+
+### Time-based (`record_type=time`)
+
+Durations in seconds:
+
+| Duration | Value | | Duration | Value | | Duration | Value |
+|----------|-------|-|----------|-------|-|----------|-------|
+| 1s | `1` | | 10s | `10` | | 5min | `300` |
+| 2s | `2` | | 15s | `15` | | 6min | `360` |
+| 3s | `3` | | 20s | `20` | | 7min | `420` |
+| 4s | `4` | | 25s | `25` | | 8min | `480` |
+| 5s | `5` | | 30s | `30` | | 9min | `540` |
+| 6s | `6` | | 45s | `45` | | 10min | `600` |
+| 7s | `7` | | 1min | `60` | | 12min | `720` |
+| 8s | `8` | | 2min | `120` | | 15min | `900` |
+| 9s | `9` | | 3min | `180` | | 20min | `1200` |
+| | | | 4min | `240` | | 25min | `1500` |
+
+| Duration | Value | | Duration | Value |
+|----------|-------|-|----------|-------|
+| 30min | `1800` | | 3h | `10800` |
+| 45min | `2700` | | 3h30 | `12600` |
+| 1h | `3600` | | 4h | `14400` |
+| 1h30 | `5400` | | 4h30 | `16200` |
+| 2h | `7200` | | 5h | `18000` |
+| 2h30 | `9000` | | 5h–10h | `19800`–`36000` |
+
+### Distance-based (`record_type=distance`)
+
+Distances in meters:
+
+| Distance | Value | | Distance | Value |
+|----------|-------|-|----------|-------|
+| 400m | `400` | | 10km | `10000` |
+| 500m | `500` | | 15km | `15000` |
+| 800m | `800` | | 10mi | `16090` |
+| 1km | `1000` | | 20km | `20000` |
+| 1500m | `1500` | | Half-marathon | `21097` |
+| 1mi | `1609` | | 25km | `25000` |
+| 2km | `2000` | | 30km | `30000` |
+| 3km | `3000` | | 35km | `35000` |
+| 2mi | `3218` | | 40km | `40000` |
+| 5km | `5000` | | Marathon | `42195` |
+| 5mi | `8045` | | 50km | `50000` |
+| | | | 60km–100km | `60000`–`100000` |
+| | | | 50mi | `80450` |
+| | | | 100mi | `160900` |
 
 ## Examples
 
@@ -108,4 +157,4 @@ A JSON array of record objects, one per item (the absolute best across all sport
 - `400` - Invalid `sports` or `items` format (must be comma-separated integers)
 - `400` - Invalid `athlete_id` or not authorized to access this athlete
 - `400` - Not authorized (missing `can_export_training` permission)
-- `429` - Rate limit exceeded (10 requests/minute, plus standard hourly and daily limits)
+- `429` - Rate limit exceeded (20 requests/minute, plus standard hourly and daily limits)
