@@ -2,7 +2,7 @@
 
 **You need a special authorization to use this endpoint, ask it to contact@nolio.io**
 
-**This endpoint has an additional rate limit of 10 requests per minute.**
+**This endpoint has an additional rate limit of 20 requests per minute.**
 
 ## Endpoint:
 
@@ -38,6 +38,12 @@ https://www.nolio.io/api/get/records/?cat=par&sports=1&items=300,1200,3600&recor
 
 Pace records (running), distance-based (10km, half-marathon, marathon):
 https://www.nolio.io/api/get/records/?cat=par&sports=1&items=10000,21097,42195&record_type=distance
+
+Power records in 2025:
+https://www.nolio.io/api/get/records/?cat=ppr&record_type=time&from=2025-01-01&to=2025-12-31
+
+Heart rate records from 2022 to 2024:
+https://www.nolio.io/api/get/records/?cat=phrr&record_type=time&from=2022-01-01&to=2024-12-31
 
 Records of a managed athlete (coach access):
 https://www.nolio.io/api/get/records/?cat=ppr&record_type=time&athlete_id=456
