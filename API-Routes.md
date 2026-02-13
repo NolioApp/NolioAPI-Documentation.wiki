@@ -6,10 +6,6 @@
 ## File
 * [**POST** /upload/file/](File-Upload)
 
-## Metrics
-* [**GET** /get/metric/](Get-Metric)
-* [**POST** /update/metric/](Metrics-Create-or-Update)
-
 ## Workouts
 * [**GET** /get/training/](Retrieve-Workouts)
 * [**GET** /get/planned/training/](Retrieve-Planned-Workouts)
@@ -26,6 +22,13 @@
 * [**POST** /create/planned/competition/](Competition-workout-create)
 * [**POST** /update/planned/competition/](Competition-workout-update)
 * [**POST** /delete/planned/competition/](Competition-workout-delete)
+
+## Metrics
+* [**GET** /get/metric/](Get-Metric)
+* [**POST** /update/metric/](Metrics-Create-or-Update)
+
+## Records
+* [**GET** /get/records/](Get-Records)
 
 ## Notes
 * [**GET** /get/note/](Retrieve-Note)
