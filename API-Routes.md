@@ -7,7 +7,7 @@
 * [**POST** /upload/file/](File-Upload)
 
 ## Metrics
-* [**GET** /get/metric/]
+* [**GET** /get/metric/](Get-Metric)
 * [**POST** /update/metric/](Metrics-Create-or-Update)
 
 ## Workouts
