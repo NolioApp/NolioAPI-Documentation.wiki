@@ -29,7 +29,7 @@ Retourne la liste paginée de tous les sportifs FFC synchronisés avec Nolio.
 
 ```bash
 curl -H "Authorization: Bearer <token>" \
-  "https://nolio.io/ffc/api/athletes/?limit=100&offset=0"
+  "https://www.nolio.io/ffc/api/athletes/?limit=100&offset=0"
 ```
 
 ### Réponse
@@ -118,15 +118,15 @@ L'admin FFC peut accéder aux records de **n'importe quel sportif FFC** via le p
 ```bash
 # Records de puissance (PPR) sur des durées, pour le sportif 12401
 curl -H "Authorization: Bearer <token>" \
-  "https://nolio.io/api/get/records/?athlete_id=12401&cat=ppr&record_type=time"
+  "https://www.nolio.io/api/get/records/?athlete_id=12401&cat=ppr&record_type=time"
 
 # Records de puissance de 2025 uniquement
 curl -H "Authorization: Bearer <token>" \
-  "https://nolio.io/api/get/records/?athlete_id=12401&cat=ppr&record_type=time&from=2025-01-01&to=2025-12-31"
+  "https://www.nolio.io/api/get/records/?athlete_id=12401&cat=ppr&record_type=time&from=2025-01-01&to=2025-12-31"
 
 # Records de puissance sur 5s, 1min et 5min
 curl -H "Authorization: Bearer <token>" \
-  "https://nolio.io/api/get/records/?athlete_id=12401&cat=ppr&record_type=time&items=5,60,300"
+  "https://www.nolio.io/api/get/records/?athlete_id=12401&cat=ppr&record_type=time&items=5,60,300"
 ```
 
 ### Réponse
