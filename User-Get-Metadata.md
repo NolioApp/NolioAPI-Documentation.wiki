@@ -9,6 +9,7 @@ Parameters :
 * limit: integer, optional, default = 15 : maximum number of values returned for each metrics type
 * from: string, optional, date format: "YYYY-MM-DD" : get all metrics after this date
 * to: string, optional, date format: "YYYY-MM-DD", can be combined with from : get all metrics before this date
+* athlete_id: integer, optional, default = current user. Can be used to retrieve data from one of your managed athletes. You can retrieve the ids with the [Get Athletes](https://github.com/NolioApp/NolioAPI-Documentation/wiki/User-Get-Athletes) route.
 
 
 Example:

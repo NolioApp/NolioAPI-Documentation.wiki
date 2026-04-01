@@ -10,7 +10,7 @@ https://www.nolio.io/api/update/planned/training/
 ```
 Parameters :
 
-* id_partner: integer, required. 
+* id_partner: integer, required.
 * sport_id: integer, required. The id of the [Nolio sport](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-Object#sport-map)
 * name: string, required.
 * date_start: string, required. date of the workout. YYYY-MM-DD format
@@ -20,6 +20,7 @@ Parameters :
 * distance : integer, optional. distance in km
 * elevation_gain : integer, optional. elevation gain in m
 * structured_workout : Array, optional. see [Structured workout](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Structured-Workout)
+* athlete_id: integer, optional. If provided, the planned training will be updated for the specified athlete (you must be their coach). You can retrieve athlete ids with the [Get Athletes](https://github.com/NolioApp/NolioAPI-Documentation/wiki/User-Get-Athletes) route.
 
 Example:
 ```json
