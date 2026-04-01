@@ -18,7 +18,8 @@ Parameters :
 * title: string, optional. 
   - Optional title that will be used for the training.
 * comment: string, optional.
-  - Optional comment that will be added to the training. 
+  - Optional comment that will be added to the training.
+* athlete_id: integer, optional. If provided, the file will be imported for the specified athlete (you must be their coach). You can retrieve athlete ids with the [Get Athletes](https://github.com/NolioApp/NolioAPI-Documentation/wiki/User-Get-Athletes) route.
 
 Example:
 ```json
