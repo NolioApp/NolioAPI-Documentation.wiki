@@ -22,6 +22,7 @@
 * [**POST** /create/planned/competition/](Competition-workout-create)
 * [**POST** /update/planned/competition/](Competition-workout-update)
 * [**POST** /delete/planned/competition/](Competition-workout-delete)
+* [**POST** /create/training/message/](Training-Message-Create)
 
 ## Metrics
 * [**GET** /get/metric/](Get-Metric)
