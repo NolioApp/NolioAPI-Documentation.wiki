@@ -43,7 +43,7 @@ GET https://www.nolio.io/api/authorize/?response_type=code&client_id=my_client_i
 
 3. The user will be prompted with a screen to approve data access to your application
 
-4. Once scopes are granted, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter. For example: http://myplatform.com/?code=ABC123. The authorization code returned expires in 10 minutes or the next step will fail. **Important** the code passed to your application will be _url encoded_ and typically must be _url decoded_ before being passed in the next step.
+4. Once scopes are granted, the request will be redirected back to the `redirect_uri` passed with the authorization `code` as a URL query parameter. For example: http://myplatform.com/?code=ABC123. The authorization code returned expires in 10 minutes or the next step will fail. **Important** the `code` parameter is delivered _url-encoded_ in the redirect URL — most HTTP clients/frameworks will decode it for you when parsing the query string. If your client does not, decode it before using it. **Do not** url-decode the `redirect_uri` value when sending it to `/api/token/`: per RFC 6749, it must be byte-for-byte identical to the value used at `/authorize/` (i.e. pass the plain `http://...` URL as the form value and let your HTTP client encode it).
 
 5. Last step is for your application to exchange the authorization code for access and refresh tokens.
 The application must make an HTTPS POST to the token URL passing the following `application/x-www-form-urlencoded` parameters:
