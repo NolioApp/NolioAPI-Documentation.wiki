@@ -1,5 +1,3 @@
-**You need a special authorization to use this endpoint, ask it to contact@nolio.io**
-
 #### Endpoint:
   - **/get/user/meta/**
   - HTTP Method: **GET**
@@ -26,6 +24,8 @@ See [Training](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-
 
 **Hours** are in **HH:MM** format with H in [0..24] & M in [0..59]
 
+Each metric value carries a `source` field: the connector that provided it (e.g. `Suunto`, `Oura`, `withings`…), or `null` for a manually entered value.
+
 ```json
 {
    "goals":[
@@ -37,17 +37,20 @@ See [Training](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Training-
          {
             "date":"2021-02-05",
             "hour":"13:30",
-            "value":55.7
+            "value":55.7,
+            "source":"withings"
          },
          {
             "date":"2020-07-28",
             "hour":null,
-            "value":56.5
+            "value":56.5,
+            "source":null
          },
          {
             "date":"2020-05-03",
             "hour":null,
-            "value":57.0
+            "value":57.0,
+            "source":null
          }
       ]
    },

@@ -31,6 +31,10 @@
 ## Records
 * [**GET** /get/records/](Get-Records)
 
+## HRV
+* [**GET** /get/hrv/rmssd/](Get-HRV-RMSSD)
+* [**GET** /get/hrv/measures/](Get-HRV-Measures)
+
 ## Notes
 * [**GET** /get/note/](Retrieve-Note)
 

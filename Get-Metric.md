@@ -1,5 +1,3 @@
-**You need a special authorization to use this endpoint, ask it to contact@nolio.io**
-
 #### Endpoint:
   - **/get/metric/**
   - HTTP Method: **GET**
@@ -18,5 +16,7 @@ See [Metric](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Metric-Obje
 
 Returns: The metric 
 ```json
-{"date": "2020-05-15", "hour": "", "value": 64.3, "unit": "kg", "type": "Poids"}
+{"date": "2020-05-15", "hour": "", "value": 64.3, "source": "withings", "unit": "kg", "type": "Poids"}
 ```
+
+The `source` field is the connector that provided the value (e.g. `Suunto`, `Oura`, `withings`…), or `null` for a manually entered value.
