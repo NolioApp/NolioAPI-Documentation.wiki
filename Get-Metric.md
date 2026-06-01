@@ -16,7 +16,7 @@ See [Metric](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Metric-Obje
 
 Returns: The metric 
 ```json
-{"date": "2020-05-15", "hour": "", "value": 64.3, "source": "withings", "unit": "kg", "type": "Poids"}
+{"id": 34, "date": "2020-05-15", "hour": "", "value": 64.3, "source": "withings", "unit": "kg", "type": "Poids"}
 ```
 
-The `source` field is the connector that provided the value (e.g. `Suunto`, `Oura`, `withings`…), or `null` for a manually entered value.
+The `source` field is the origin of the value — a third-party connector (`Suunto`, `Oura`, `withings`…), a Nolio-internal origin (`dynamic` for formula-computed, `csv_import`…), or `null` when no origin is recorded (typical manual entry).

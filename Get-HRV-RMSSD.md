@@ -86,3 +86,4 @@ A JSON array of [Metric](https://github.com/NolioApp/NolioAPI-Documentation/wiki
 
 - `400` - Invalid date format for `from` or `to`
 - `400` - Invalid `source` value
+- `403` - Invalid `athlete_id` (malformed value), or you are not allowed to access that managed athlete

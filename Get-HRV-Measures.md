@@ -13,7 +13,7 @@ This data only exists for in-app measurements — connected wearables never expo
 
 | Parameter | Required | Type | Description |
 |-----------|----------|------|-------------|
-| `from` | no | string | Start date (inclusive), format `YYYY-MM-DD`. If omitted, defaults to the last 90 days |
+| `from` | no | string | Start date (inclusive), format `YYYY-MM-DD`. If omitted, defaults to a 90-day window ending at `to` (or at today if `to` is also omitted) |
 | `to` | no | string | End date (inclusive), format `YYYY-MM-DD` |
 | `limit` | no | int | Maximum number of measurements returned (default 15; max 366, or 31 when `with_raw=true`) |
 | `with_raw` | no | bool | `true` to include the raw RR intervals (`raw_rrs`). Heavy payload — omitted by default |
@@ -87,3 +87,4 @@ A JSON array of HRV measurement objects (most recent first). All index fields ar
 ## Errors
 
 - `400` - Invalid date format for `from` or `to`
+- `403` - Invalid `athlete_id` (malformed value), or you are not allowed to access that managed athlete
