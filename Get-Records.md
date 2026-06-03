@@ -1,7 +1,5 @@
 # Get Records
 
-**You need a special authorization to use this endpoint, ask it to contact@nolio.io**
-
 **This endpoint has an additional rate limit of 20 requests per minute.**
 
 ## Endpoint:
@@ -156,5 +154,4 @@ A JSON array of record objects, one per item (the absolute best across all sport
 - `400` - Invalid date format for `from` or `to`
 - `400` - Invalid `sports` or `items` format (must be comma-separated integers)
 - `400` - Invalid `athlete_id` or not authorized to access this athlete
-- `400` - Not authorized (missing `can_export_training` permission)
 - `429` - Rate limit exceeded (20 requests/minute, plus standard hourly and daily limits)

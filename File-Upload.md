@@ -40,8 +40,6 @@ Example:
 
   * Training already imported
 
-  * .tcx files not authorized, you need to ask permission to contact@nolio.io
-
 
 
 

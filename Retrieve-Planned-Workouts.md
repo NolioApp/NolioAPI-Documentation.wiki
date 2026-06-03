@@ -1,5 +1,3 @@
-**You need a special authorization to use this endpoint, ask it to contact@nolio.io**
-
 #### Endpoint:
   - **/get/planned/training/**
   - HTTP Method: **GET**
