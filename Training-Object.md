@@ -27,6 +27,7 @@
 | sport           | String  |              |      |
 | sport_id           | Integer  |              | Nolio sport_id   |
 | date_start     | Date    |              | YYYY-MM-DD format |
+| date_end     | Date    |              | YYYY-MM-DD format, empty string for a single-day event |
 | hour_start     | Date    |              | HH:MM:SS format |
 | description    | String  |              |          |
 | duration       | Integer | seconds      |          |
@@ -34,6 +35,10 @@
 | rpe            | Integer | from 1 to 10 |          |
 | feeling        | Integer | from 1 to 5  |          |
 | elevation_gain | Integer | meters       |          |
+| elevation_loss | Integer | meters       |          |
+| kilojoules | Float | kJ       | Total work          |
+| avg_watt | Float | W       | Average power          |
+| max_watt | Float | W       | Maximum power          |
 | load_foster | Float |        |          |
 | load_coggan | Float |        |          |
 | rest_hr_user | Integer | bpm       | Workout user resting heartrate (not during the workout)        |
@@ -51,6 +56,31 @@
 | planned_description | String |  | Planned workout description       |
 | planned_load_coggan | Float |  | Planned workout Coggan load       |
 | is_competition | Bool |  | Is the workout flagged as competition or not       |
+| zones | Object |  | Time spent in each training zone, keyed by stream. See [Zones map](#zones-map) below       |
+
+### Zones map
+
+Only present on achieved workouts (`/get/training/`, `/get/training/info/`). `zones` is an object keyed by stream type (e.g. `heartrate`, `watts`, `pace`, `cadence`, `altitude`). Each key maps to an array of zone buckets, each carrying its own `min`/`max` bounds. A stream with no zone data is absent. The key `N/A` is used when a zone has no resolvable stream.
+
+| Field | Type | Unit | Comment |
+|-------|------|------|---------|
+| min | Float |  | Lower bound of the zone (in the stream's unit) |
+| max | Float |  | Upper bound of the zone (in the stream's unit) |
+| duration | Integer | seconds | Time spent in the zone |
+
+```json
+"zones": {
+  "heartrate": [
+    {"min": 0,   "max": 120, "duration": 300},
+    {"min": 120, "max": 140, "duration": 1800},
+    {"min": 140, "max": 160, "duration": 900}
+  ],
+  "watts": [
+    {"min": 0,   "max": 150, "duration": 600},
+    {"min": 150, "max": 250, "duration": 2100}
+  ]
+}
+```
 
 
 ## Planned Training map (for retrieving)
@@ -62,12 +92,17 @@
 | sport           | String  |              |      |
 | sport_id           | Integer  |              | Nolio sport_id   |
 | date_start     | Date    |              | YYYY-MM-DD format |
+| date_end     | Date    |              | YYYY-MM-DD format, empty string for a single-day event |
 | hour_start     | Date    |              | HH:MM:SS format |
 | description    | String  |              |          |
 | duration       | Integer | seconds      |          |
 | distance       | Float | kilometers   |          |
 | rpe            | Integer | from 1 to 10 |          |
 | elevation_gain | Integer | meters       |          |
+| elevation_loss | Integer | meters       |          |
+| kilojoules | Float | kJ       | Total work          |
+| avg_watt | Float | W       | Average power          |
+| max_watt | Float | W       | Maximum power          |
 | load_foster | Float |        |          |
 | load_coggan | Float |        |          |
 | is_competition | Bool |  | Is the workout flagged as competition or not       |

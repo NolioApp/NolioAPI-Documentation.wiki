@@ -9,6 +9,7 @@
 
 ## Workouts
 * [**GET** /get/training/](Retrieve-Workouts)
+* [**GET** /get/training/info/](Get-Training-Info)
 * [**GET** /get/planned/training/](Retrieve-Planned-Workouts)
 * [**GET** /get/training/streams/](Retrieve-Streams-Workout)
 * [**POST** /create/training/](Workout-Create)
@@ -38,6 +39,13 @@
 
 ## Notes
 * [**GET** /get/note/](Retrieve-Note)
+* [**GET** /get/planned/note/](Retrieve-Planned-Note)
+* [**POST** /create/note/](Note-Create)
+* [**POST** /update/note/](Note-Update)
+* [**POST** /delete/note/](Note-Delete)
+* [**POST** /create/planned/note/](Planned-Note-Create)
+* [**POST** /update/planned/note/](Planned-Note-Update)
+* [**POST** /delete/planned/note/](Planned-Note-Delete)
 
 ## Objects
 * [**Metric**](Metric-Object)
