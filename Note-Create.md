@@ -34,6 +34,8 @@ A JSON containing the note data that was created
 
 ### Specific status code
 
+* 201 Created — the note was created successfully (the response body is the created note data).
+
 * 400 Bad request
 
   * A note already exists for this `id_partner`

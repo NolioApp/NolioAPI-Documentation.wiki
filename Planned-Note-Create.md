@@ -35,6 +35,8 @@ A JSON containing the planned note data that was created
 
 ### Specific status code
 
+* 201 Created — the planned note was created successfully (the response body is the created note data).
+
 * 400 Bad request
 
   * A planned note already exists for this `id_partner`

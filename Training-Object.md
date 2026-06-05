@@ -34,8 +34,8 @@
 | distance       | Float | kilometers   |          |
 | rpe            | Integer | from 1 to 10 |          |
 | feeling        | Integer | from 1 to 5  |          |
-| elevation_gain | Integer | meters       |          |
-| elevation_loss | Integer | meters       |          |
+| elevation_gain | Float | meters       |          |
+| elevation_loss | Float | meters       |          |
 | kilojoules | Float | kJ       | Total work          |
 | avg_watt | Float | W       | Average power          |
 | max_watt | Float | W       | Maximum power          |
@@ -60,7 +60,7 @@
 
 ### Zones map
 
-Only present on achieved workouts (`/get/training/`, `/get/training/info/`). `zones` is an object keyed by stream type (e.g. `heartrate`, `watts`, `pace`, `cadence`, `altitude`). Each key maps to an array of zone buckets, each carrying its own `min`/`max` bounds. A stream with no zone data is absent. The key `N/A` is used when a zone has no resolvable stream.
+Only present on achieved workouts (`/get/training/`, `/get/training/info/`). `zones` is an object keyed by stream type (e.g. `heartrate`, `watts`, `pace`, `cadence`, `altitude`). Each key maps to an array of zone buckets, each carrying its own `min`/`max` bounds. A stream with no zone data is absent. The key `N/A` is used when a zone has no resolvable stream. The `zones` field is **always present** on an achieved workout: when no zone data is available at all, it is an empty object `{}` (never omitted).
 
 | Field | Type | Unit | Comment |
 |-------|------|------|---------|
@@ -98,8 +98,8 @@ Only present on achieved workouts (`/get/training/`, `/get/training/info/`). `zo
 | duration       | Integer | seconds      |          |
 | distance       | Float | kilometers   |          |
 | rpe            | Integer | from 1 to 10 |          |
-| elevation_gain | Integer | meters       |          |
-| elevation_loss | Integer | meters       |          |
+| elevation_gain | Float | meters       |          |
+| elevation_loss | Float | meters       |          |
 | kilojoules | Float | kJ       | Total work          |
 | avg_watt | Float | W       | Average power          |
 | max_watt | Float | W       | Maximum power          |

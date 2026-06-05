@@ -31,11 +31,18 @@ Returns: An athlete’s workouts
     "sport": "Running",
     "sport_id": 2,
     "date_start": "2021-04-04",
+    "date_end": "",
     "duration": 4109,
     "distance": 11.97,
     "rpe": 5,
     "feeling": 4,
     "description": "The place to be",
+    "elevation_gain": 250.0,
+    "elevation_loss": 240.0,
+    "is_competition": false,
+    "kilojoules": 0,
+    "avg_watt": 0,
+    "max_watt": 0,
     "load_foster": 342.4166666666667,
     "load_coggan": 68.48333333333332,
     "rest_hr_user": 50,
@@ -46,6 +53,11 @@ Returns: An athlete’s workouts
     "weight": 66.0,
     "critical_power": 303.0,
     "wbal": 22000.0,
+    "zones": {
+      "heartrate": [
+        {"min": 120, "max": 140, "duration": 1800}
+      ]
+    },
     "file_url": "<file_url>",
     "planned_name": "CaP - Fartleck Trail",
     "planned_sport": "Running",
@@ -59,11 +71,18 @@ Returns: An athlete’s workouts
     "sport": "Bike",
     "sport_id": 14,
     "date_start": "2021-04-03",
+    "date_end": "",
     "duration": 12965,
     "distance": 77.71,
     "rpe": 3,
     "feeling": 4,
     "description": "",
+    "elevation_gain": 820.0,
+    "elevation_loss": 815.0,
+    "is_competition": false,
+    "kilojoules": 2390.0,
+    "avg_watt": 184.0,
+    "max_watt": 642.0,
     "load_foster": 648.25,
     "load_coggan": 131.65223201172338,
     "rest_hr_user": 50,
@@ -74,9 +93,15 @@ Returns: An athlete’s workouts
     "weight": 66.0,
     "critical_power": 303.0,
     "wbal": 22000.0,
+    "zones": {
+      "watts": [
+        {"min": 0, "max": 150, "duration": 600},
+        {"min": 150, "max": 250, "duration": 2100}
+      ]
+    },
     "file_url": "<file_url>",
     "planned_name": "Bike",
-    "planned_sport": "Bike,
+    "planned_sport": "Bike",
     "planned_sport_id": 14,
     "planned_description": "",
     "planned_load_coggan": 0

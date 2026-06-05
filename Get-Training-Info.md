@@ -108,7 +108,7 @@ The per-sample objects may contain the following keys (a key is omitted from a s
 | pace | meters per second |  |
 | altitude | meters |  |
 | gps |  | `[latitude, longitude]` |
-| torque | N.m | Cycling only (computed from watts + cadence) |
+| torque | N.m | Bike-type sports only (the sport's `is_bike` sub-type), and only when both watts and cadence are present (computed from watts + cadence) |
 | wbal | J | Only when the workout has power data |
 | left_balance | % | Only when the workout has power data |
 | left_power_phase_start | ° | Power pedal phase, only when the workout has power data |

@@ -8,7 +8,7 @@ You can setup the URLs where to receive the events in the Nolio API admin.
 
 There are currently 3 webhook channels, each with its own URL:
 * **Achieved event** (`webhook_event_real_url`) — events in the achieved Calendar (Training, Note, Competition)
-* **Planned event** (`webhook_event_planned_url`) — events in the planned Calendar (TrainingPlanned, CompetitionPlanned, NotePlanned, QuizPlanned)
+* **Planned event** (`webhook_event_planned_url`) — events in the planned Calendar (TrainingPlanned, CompetitionPlanned, NotePlanned, QuizPlanned, MessageTriggerPlanned)
 * **Metrics** (`webhook_metrics_url`) — new or updated metrics
 
 If you leave a URL blank, no webhook will be triggered for that channel.
@@ -53,11 +53,15 @@ Planned events are sent to the `webhook_event_planned_url`. The payload format i
 * `updated_planned_event`
 * `deleted_planned_event`
 
-`object_type` can be: `TrainingPlanned`, `CompetitionPlanned`, `NotePlanned`, `QuizPlanned`.
+`object_type` can be: `TrainingPlanned`, `CompetitionPlanned`, `NotePlanned`, `QuizPlanned`, `MessageTriggerPlanned`.
+
+`MessageTriggerPlanned` is a planned automated message scheduled on the athlete's Calendar. It follows the same full lifecycle as the other planned objects: `new_planned_event` on creation, `updated_planned_event` on edit, and `deleted_planned_event` on removal.
 
 ### Fan-out: one webhook per concerned athlete
 
 A planned event can target several athletes at once (a group session, or one session planned for many athletes). Nolio sends **one webhook per concerned athlete**: each delivery carries the `user_id` of a single athlete, so a planned event targeting 5 athletes produces 5 webhook calls (all with the same `object_id`, different `user_id`). Use the `(object_id, user_id)` couple to deduplicate on your side if needed.
+
+> **No webhook for two internal cases** (useful when debugging a "missing" webhook): the *host* event of a group planning (the mother event used internally to fan out one session per athlete) does **not** emit a webhook — only the per-athlete events it spawns do. Likewise, events that belong to a **plan template/library** (`plan_frame`, the reusable model — not an applied plan) emit **no** webhook. Events created by *applying* a plan to an athlete's Calendar do fire webhooks normally.
 
 ## Metrics payload
 
