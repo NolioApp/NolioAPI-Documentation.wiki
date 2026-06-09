@@ -16,7 +16,11 @@ https://www.nolio.io/api/update/metric/
 Parameters :
 
 * metric_id: integer, required. The id for the corresponding Nolio [metric](https://github.com/NolioApp/NolioAPI-Documentation/wiki/Metric-Object)
-* new_value: integer, required.
+* new_value: number (integer or decimal), required. Must be finite and positive. Some metrics have an upper bound:
+  * Weight (metric_id 2): 0–200
+  * Body fat percent (metric_id 3): 0–100
+  * all other metrics: positive, no upper bound
+  * `NaN` and `Infinity` are rejected with a 400
 * date_start: string, required. date of the metric. YYYY-MM-DD format
 * athlete_id: integer, optional. If provided, the metric will be created/updated for the specified athlete (you must be their coach). You can retrieve athlete ids with the [Get Athletes](https://github.com/NolioApp/NolioAPI-Documentation/wiki/User-Get-Athletes) route.
 

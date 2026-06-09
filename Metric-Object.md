@@ -1,4 +1,4 @@
-All metrics value are stored as integers
+Metric values are stored as numbers — integers or decimals (e.g. Maximal Aerobic Speed = 16.6 km/h).
 
 | Nolio Metric          | Metric Id | Metric Type | Unit               |
 |-----------------------|-----------|-------------|--------------------|
