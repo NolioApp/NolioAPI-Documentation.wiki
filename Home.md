@@ -28,9 +28,14 @@ Accept: application/json
 
 API requests are made using JSON data passing a `Content-Type` of `application/json` and `Accept header` of `application/json`. By default all API requests will return JSON data.
 
-## Production system
+## App types
 
-When access to Nolio API is granted, you will be able to directly call our production server with your development app. 
+Each developer account comes with two applications:
+
+* a **Personal app** — for integrations bound to your own account or a small set of users (capped at 5 synchronized users),
+* a **Multi-user app** — for distributing your integration to other users (uncapped).
+
+When access to Nolio API is granted, you can directly call our live API with either app.
 Ask for more informations by [contacting us](https://github.com/NolioApp/NolioAPI-Documentation/wiki/ContactUs)
 
 ## Rate limits
@@ -39,18 +44,18 @@ Nolio API usage is limited to avoid too many calls on our servers.
 
 There is an hour limit and a daily limit.
 
-### Development app (and new apps) :
+### Personal app :
 
-* 200 requests per hour
-* 2000 requests per day
+* 1000 requests per hour
+* 10000 requests per day
 
-### Production app
+### Multi-user app :
 
-* 500 requests per hour + 20 * <number_of_users_synced_with_your_app>
+* 1000 requests per hour + 50 * <number_of_users_synced_with_your_app>
 
-* 5000 requests per day + 100 * <number_of_users_synced_with_your_app>
+* 10000 requests per day + 250 * <number_of_users_synced_with_your_app>
 
-Production application is disabled by default, you need to contact us when you want to enable it after testing with development apps.
+The multi-user application is disabled by default, you need to contact us when you want to enable it after testing with your personal app.
 
 Note that requests violating the short term limit will still count toward the long term limit.
 
