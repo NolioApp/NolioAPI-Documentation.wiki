@@ -87,7 +87,7 @@ grant_type=authorization_code&code=ABC123&redirect_uri=https%3A%2F%myplatform.co
 > **Personal application user limit.** Personal applications are limited to **5 synchronized users** by default. Once the limit is reached, the token exchange for a *new* user returns an HTTP `403` with body `{"error": "access_denied", "error_description": "Personal app user limit reached (5 max)"}`. Users already synchronized are not affected and can keep refreshing their tokens. Switch to a multi-user application to lift this limit — contact contact@nolio.io.
 
 ## Refreshing an Access Token
-Access tokens are short lived and will expire after a brief period (24h currently). When the token is granted the `expires_in` value contains the number of seconds the token is valid from issue. Using an expired access token will result in the API call returning an HTTP 401 Unauthorized response. Once expired your application will need to make a request using the access token and refresh token to get a new valid token.
+Access tokens are short lived and will expire after a brief period (24h currently). When the token is granted the `expires_in` value contains the number of seconds the token is valid from issue. Using an expired (or otherwise invalid) access token will result in the API call returning an HTTP 401 Unauthorized response, carrying a `WWW-Authenticate: Bearer error="invalid_token"` header. Standards-compliant OAuth2 clients can watch for this 401 to trigger their automatic token refresh. Once expired your application will need to make a request using the refresh token to get a new valid token.
 
 To refresh an access token make an HTTP POST call to the token endpoint passing the following `application/x-www-form-urlencoded` parameters:
 
