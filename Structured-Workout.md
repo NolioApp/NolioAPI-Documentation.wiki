@@ -155,6 +155,7 @@ Example 1
 
    * target_type
      * pace
+     * pace_min100
      * speed
      * power
      * heartrate
@@ -169,12 +170,14 @@ Example 1
 | power | W |
 | speed | km/h |
 | pace | mps (meters/s)|
+| pace_min100 | mps (meters/s)|
 | cadence | rpm |
 
 3. Notes
 
    * **step_duration_value** values are integers.
    * If target_type is not "no_target", target_value_max is mandatory, but target_value_min is optional. If both target_value_min and target_value_max are completed, target will be a range of [target_value_min, target_value_max], otherwise it will be a target of target_value_max
+   * **pace** and **pace_min100** both take a value in m/s; they only differ in how the target is displayed. Use **pace** for run/bike-style pace (shown in min/km) and **pace_min100** for swim pace (shown in min/100m).
    * For open duration steps you can add "open_duration" : true to a step.
    * You can add linebreaks on the comment field with \n
 
