@@ -12,3 +12,5 @@ Metric values are stored as numbers — integers or decimals (e.g. Maximal Aerob
 | VO2MAX                | 8         | Numeric     | ml/min/kg          |
 | Resting heartrate    | 9         | Numeric     | bpm                |
 | rFTP (running FTP)   | 28        | Numeric     | watts |
+| Critical run speed (Vitesse critique course in French) | 1511 | Pace | seconds per km (e.g. 240 = 4:00 min/km) |
+| Critical swim speed / CSS (Vitesse critique natation in French) | 1512 | Pace | seconds per 100 m (e.g. 90 = 1:30 min/100 m) |
