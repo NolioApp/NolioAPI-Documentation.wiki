@@ -1,5 +1,8 @@
 # Nolio Public API
 
+> ⚠️ **API v1 is deprecated and will be shut down on 30 June 2027.**
+> This wiki documents API v1. New integrations use API v2 and the Nolio MCP: [API v2 reference](https://www.nolio.io/api/v2/docs/). To move an existing integration, see the [migration guide](https://media.cdn.nolio.io/api/migration-v1-to-v2.pdf).
+
 ## Intro
 
 Nolio API was created to allow authenticated external third parties access or push data in Nolio. To use the API you will need the application credentials available on Nolio API Portal (requests can be made at www.nolio.io/api).
