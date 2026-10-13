@@ -65,6 +65,16 @@ Please contact us if you think the rate limits do not suits your usage, we can i
 
 You must implements your own logic if a request failed for any reason (429 too many requests, …)
 
+## Connector terms
+
+Some connected services restrict what Nolio may share with other applications. Workouts and metrics coming from Strava and Whoop, and metrics coming from Oura, are still returned, but their measured fields (duration, distance, power, heart rate, `file_url`, streams, laps, metric `value`…) are set to `null` and the object carries a `restriction` marker:
+
+```json
+{"restriction": {"code": "connector_terms", "source": "strava", "message": "Hidden under Strava's terms.", "fields": ["duration", "distance"]}}
+```
+
+`fields` lists the fields set to `null`. The name, sport, date, RPE and feeling entered in Nolio are still returned.
+
 
 # API response status code
 
